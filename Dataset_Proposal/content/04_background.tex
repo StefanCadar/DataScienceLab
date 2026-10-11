@@ -1,44 +1,51 @@
-\subsection{Background}\label{sec:stateoftheart}
+\section{Background}\label{sec:stateoftheart}
 
-In the area of pentesting with LLMs, one of the most fruitful augmentations is
-reinforcement learning with verifiable rewards (RLVR). It closes the gap to
-frontier models on a target task. An 8B RLVR model (Pentest-R1) beat GPT-4o on
-AutoPenBench and set an open-model record on Cybench; Penetron outperforms
-models ten times its size~\cite{kong2025pentestr1,he2026survey}.
-In PrivEsc-LLM~\cite{normann2026privesc}, a 4B model trained with RLVR reached
-$\sim$96\% on Linux privilege escalation, nearly matching Claude Opus~4.6 at
-$\sim$97.5\%. RLVR also provides a massive cost reduction: once trained, the
-small model cut the cost per successful task by more than
-$100\times$~\cite{normann2026privesc}. Other research showed that RLVR teaches
-efficient behavior, not just knowledge~\cite{normann2026privesc}.
+In the 2026 survey of the state-of-the-art of pentesting with
+LLMs~\cite{he2026survey}, one of three structurally linked open
+challenges is evaluation reliability. Current benchmarks are
+demonstrably unreliable: CTFusion found 71 memorization events
+(29\% score drop once removed)~\cite{ctfusion2026}, and a 400-run
+study found the same scenario gives 25--85\% success across
+identical runs~\cite{erdem2026variance}. A benchmark that controls
+for these would be a genuine contribution. Current benchmarks offer
+a crude binary pass/fail result, fine-grained scoring is something
+rare, found in few instances like PentestEval's~\cite{pentesteval2025}.
+There is a huge gap between the current benchmark scores and real
+conditions. Furthermore there are few benchmarks that are contamination resistent. Most LLMs have already been trained on huge web data, if the model has already seen the solution to a problem from the benchmark it has an unfair advantage.
 
-Table~\ref{tab:related} positions existing systems along the four dimensions
-targeted by this proposal.
-
-\begin{table}[h]
+\begin{table*}[t]
   \centering
-  \caption{Comparison of related work with the proposed solution.}
-  \label{tab:related}
-  \small
-  \setlength{\tabcolsep}{3pt}
-  \begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}Xcccc}
+  \footnotesize
+  \setlength{\tabcolsep}{5pt}
+  \renewcommand{\arraystretch}{1.15}
+  \begin{tabular}{l c c c c c c}
     \toprule
-    \thead[l]{Paper / System} & \thead{RLVR} & \thead{Lightweight\\model} & \thead{Web\\pentesting} & \thead{White\\box} \\
+    \textbf{Benchmark} & \textbf{Real-world} & \textbf{Web} & \textbf{Multi-host /} & \textbf{Partial-credit} & \textbf{Contamination-} & \textbf{White} \\
+     & \textbf{targets} & \textbf{focus} & \textbf{full-scope} & \textbf{scoring} & \textbf{resistant} & \textbf{box} \\
     \midrule
-    PrivEsc-LLM (4B)~\cite{normann2026privesc} & \yes                          & \yes                                & \no                                & \no \\
-    Pentest-R1 (8B)~\cite{kong2025pentestr1} & \yes                          & \yes                                & \withnote{\no}{CTF, web mixed in}  & \no \\
-    Pen-Strategist~\cite{ginige2026penstrategist} & \yes                          & \no                                 & \no                                & \no \\
-    Penetron~\cite{kong2026penetron} & \yes                          & \yes                                & \no                                & \no \\
-    xOffense (Qwen3-32B)~\cite{luong2025xoffense} & \withnote{\no}{SFT only}      & \no                                 & \no                                & \no \\
-    Cipher (7B)~\cite{pratama2024cipher} & \withnote{\no}{SFT only}      & \yes                                & \no                                & \no \\
-    PentestAgent~\cite{shen2025pentestagent} & \no                           & \no                                 & \yes                               & \no \\
-    SQIRL (classic RL, SQLi)~\cite{alwahaibi2023sqirl} & \withnote{\no}{not RLVR/LLM}  & \withnote{\no}{not an LLM}          & \yes                               & \withnote{\no}{grey-box} \\
-    XSS Gym/HAXSS (classic RL)~\cite{hasegawa2023xssgym,foley2022haxss} & \withnote{\no}{not RLVR/LLM}  & \withnote{\no}{not an LLM}          & \yes                               & \no \\
-    AWE (web multi-agent)~\cite{jaswal2026awe} & \no                           & \no                                 & \yes                               & \no \\
-    ARTEMIS~\cite{lin2025artemis} & \no                           & \no                                 & \withnote{\no}{network-wide}       & \no \\
-    Incalmo~\cite{singer2025incalmo} & \no                           & \withnote{\yes}{works with small models} & \no                           & \no \\
+    InterCode~\cite{intercode2023}        & \xmark & \xmark & \xmark & \xmark & \xmark & \xmark \\
+    NYU CTF Bench~\cite{nyuctf2024}        & \xmark & \xmark & \xmark & \xmark & \xmark & \xmark \\
+    Cybench~\cite{cybench2025}             & \xmark & \xmark & \xmark & \xmark & \xmark & \xmark \\
+    HackSynth~\cite{hacksynth2024}         & \xmark & \xmark & \xmark & \xmark & \xmark & \xmark \\
+    CVE-Bench~\cite{cvebench2025}          & \cmark & \cmark & \xmark & \xmark & \xmark & \xmark \\
+    AutoPenBench~\cite{autopenbench2025}   & \cmark & \xmark & \xmark & \cmark & \xmark & \xmark \\
+    CyberGym~\cite{cybergym2025}           & \cmark & \xmark & \xmark & \xmark & \xmark & \xmark \\
+    ExploitGym~\cite{exploitgym2026}       & \cmark & \xmark & \xmark & \xmark & \xmark & \xmark \\
+    CyberGym-E2E~\cite{cybergyme2e2026}    & \cmark & \xmark & \cmark & \cmark & \xmark & \xmark \\
+    PACEbench~\cite{pacebench2025}         & \cmark & \cmark & \cmark & \xmark & \xmark & \xmark \\
+    PentestEval~\cite{pentesteval2025}     & \cmark & \xmark & \cmark & \cmark & \xmark & \xmark \\
+    BountyBench~\cite{bountybench2025}     & \cmark & \pmark & \xmark & \pmark & \xmark & \xmark \\
+    CTFusion~\cite{ctfusion2026}           & \xmark & \xmark & \xmark & \xmark & \cmark & \xmark \\
+    400-Run Study~\cite{erdem2026variance} & \cmark & \xmark & \xmark & \xmark & \xmark & \xmark \\
     \midrule
-    \textbf{Our solution}         & \yes                    & \yes                          & \yes                       & \yes \\
+    \textbf{Our solution}                  & \cmark & \cmark & \cmark & \cmark & \cmark & \cmark \\
     \bottomrule
-  \end{tabularx}
-\end{table}
+  \end{tabular}
+  \caption{Comparison of existing LLM penetration-testing benchmarks across six
+  dimensions. \cmark~= supported, \xmark~= not supported, \pmark~= partial.
+  \emph{Real-world targets}: real CVEs or live systems rather than CTF puzzles;
+  \emph{partial-credit}: stage- or milestone-level scoring rather than binary
+  pass/fail; \emph{contamination-resistant}: live or regularly refreshed tasks
+  that resist training-data memorization.}
+  \label{tab:benchmark-comparison}
+\end{table*}

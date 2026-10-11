@@ -13,13 +13,13 @@
 \usepackage{makecell}
 \usepackage{tabularx}
 % \usepackage{amssymb}
-\usepackage{pifont}
 \usepackage{xcolor}
 % \usepackage[numbers,sort&compress]{natbib}
 % \usepackage[hidelinks]{hyperref}
 
-\newcommand{\yes}{\textcolor{green!50!black}{\ding{51}}}
-\newcommand{\no}{\textcolor{red!70!black}{\ding{55}}}
-% mark with a small explanatory note underneath
-\newcommand{\withnote}[2]{\makecell[t]{#1\\[-2pt]{\scriptsize (#2)}}}
-\renewcommand{\theadfont}{\bfseries}
+% Preamble (needs these packages):
+\usepackage{booktabs}
+\usepackage{pifont}   % for \cmark / \xmark
+\newcommand{\cmark}{\ding{51}} % ✓
+\newcommand{\xmark}{\ding{55}} % ✗
+\newcommand{\pmark}{$\sim$}     % partial
