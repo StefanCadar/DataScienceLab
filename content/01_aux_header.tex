@@ -4,3 +4,22 @@
 \usepackage{tikz}
 \usetikzlibrary{bayesnet}
 \usetikzlibrary{positioning}
+
+% \usepackage[utf8]{inputenc}
+% \usepackage[T1]{fontenc}
+% \usepackage{lmodern}
+% \usepackage[margin=2.5cm]{geometry}
+% \usepackage{booktabs}
+\usepackage{makecell}
+\usepackage{tabularx}
+% \usepackage{amssymb}
+\usepackage{pifont}
+\usepackage{xcolor}
+% \usepackage[numbers,sort&compress]{natbib}
+% \usepackage[hidelinks]{hyperref}
+
+\newcommand{\yes}{\textcolor{green!50!black}{\ding{51}}}
+\newcommand{\no}{\textcolor{red!70!black}{\ding{55}}}
+% mark with a small explanatory note underneath
+\newcommand{\withnote}[2]{\makecell[t]{#1\\[-2pt]{\scriptsize (#2)}}}
+\renewcommand{\theadfont}{\bfseries}

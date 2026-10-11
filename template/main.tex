@@ -18,14 +18,15 @@
 
 \textbf{\Large Project Description}
 
-\input{content/04_starting_point}
+\section{Project description}
 
-\input{content/06_objectives_and_work}
+\input{content/04_background}
 
-\input{content/07_diversity}
+\input{content/05_objectives}
 
-\section{Project- and subject-related list of publications}
+\input{content/06_tasks}
 
+\section{References}
 % own pubs coming first, may not exceed 10
 \newrefcontext{own}
 \printbibliography[keyword=own,heading=none,resetnumbers=true]
@@ -35,13 +36,5 @@
 \newrefcontext
 \DeclareNameAlias{author}{FirstLast}
 \printbibliography[heading=none,notkeyword=own,notkeyword=ownpreprint,resetnumbers=true]
-
-\input{content/08_supplement}
-
-\subsubsection{List of used acronyms}
-\input{content/03_acronyms}
-
-
-\input{content/09_modules}
 
 \end{document}
