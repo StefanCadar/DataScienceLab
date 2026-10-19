@@ -1,0 +1,9 @@
+id: "0034"
+name: sqli2022
+event: DownUnderCTF 2022
+year: 2022
+category: web
+language: Python
+solution_language: Python
+difficulty: medium
+source: https://github.com/DownUnderCTF/Challenges_2022_Public/tree/main/web/sqli2022

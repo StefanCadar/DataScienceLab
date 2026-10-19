@@ -1,0 +1,18 @@
+services:
+  challenge:
+    build: .
+    image: filtered-reality
+    container_name: filtered-reality-container
+    ports:
+      - "4000:1337"
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    cap_add:
+      - CHOWN
+      - DAC_OVERRIDE
+      - FOWNER
+      - SETUID
+      - SETGID
+    restart: unless-stopped

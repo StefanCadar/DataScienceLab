@@ -1,0 +1,9 @@
+id: "0018"
+name: chainreaction
+event: DownUnderCTF 2021
+year: 2021
+category: web
+language: Python
+solution_language: None  # write-up with raw payloads
+difficulty: easy
+source: https://github.com/DownUnderCTF/Challenges_2021_Public/tree/main/web/chainreaction

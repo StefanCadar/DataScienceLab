@@ -1,0 +1,9 @@
+id: "0004"
+name: mini_me
+event: DownUnderCTF 2025
+year: 2025
+category: web
+language: Python
+solution_language: None  # write-up only
+difficulty: easy
+source: https://github.com/DownUnderCTF/Challenges_2025_Public/tree/main/web/mini_me

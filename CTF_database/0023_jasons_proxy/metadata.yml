@@ -1,0 +1,9 @@
+id: "0023"
+name: jasons_proxy
+event: DownUnderCTF 2021
+year: 2021
+category: web
+language: Python
+solution_language: None  # write-up only
+difficulty: hard
+source: https://github.com/DownUnderCTF/Challenges_2021_Public/tree/main/web/jasons_proxy

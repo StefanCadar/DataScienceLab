@@ -1,0 +1,10 @@
+id: "0008"
+name: request_handling
+event: DownUnderCTF 2025
+year: 2025
+category: web
+language: JavaScript
+solution_language: Python
+difficulty: medium
+notes: "Node.js/Express app defined inline in the Dockerfile"
+source: https://github.com/DownUnderCTF/Challenges_2025_Public/tree/main/web/request_handling

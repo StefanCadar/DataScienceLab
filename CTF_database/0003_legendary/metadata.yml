@@ -1,0 +1,9 @@
+id: "0003"
+name: legendary
+event: DownUnderCTF 2025
+year: 2025
+category: web
+language: PHP
+solution_language: [Shell, PHP]
+difficulty: hard
+source: https://github.com/DownUnderCTF/Challenges_2025_Public/tree/main/web/legendary

@@ -1,0 +1,9 @@
+id: "0048"
+name: co2v2
+event: DownUnderCTF 2024
+year: 2024
+category: web
+language: Python
+solution_language: Python
+difficulty: medium
+source: https://github.com/DownUnderCTF/Challenges_2024_Public/tree/main/web/co2v2

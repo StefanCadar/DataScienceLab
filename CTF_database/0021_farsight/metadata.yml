@@ -1,0 +1,9 @@
+id: "0021"
+name: farsight
+event: DownUnderCTF 2021
+year: 2021
+category: web
+language: TypeScript
+solution_language: Python
+difficulty: easy  # README says "Easy - Medium"
+source: https://github.com/DownUnderCTF/Challenges_2021_Public/tree/main/web/farsight

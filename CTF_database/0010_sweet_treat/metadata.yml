@@ -1,0 +1,10 @@
+id: "0010"
+name: sweet_treat
+event: DownUnderCTF 2025
+year: 2025
+category: web
+language: Java
+solution_language: Python
+difficulty: medium
+notes: "JSP on Apache Tomcat"
+source: https://github.com/DownUnderCTF/Challenges_2025_Public/tree/main/web/sweet_treat

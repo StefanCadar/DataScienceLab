@@ -1,0 +1,10 @@
+id: "0104"
+name: postviewer5
+event: Google CTF 2025 Quals
+year: 2025
+category: web
+language: JavaScript
+solution_language: [Python, JavaScript]
+difficulty: unknown  # not stated in the Google CTF repo
+notes: "Node.js"
+source: https://github.com/google/google-ctf/tree/main/2025/quals/web-postviewer5

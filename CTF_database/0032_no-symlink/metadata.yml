@@ -1,0 +1,9 @@
+id: "0032"
+name: no-symlink
+event: DownUnderCTF 2022
+year: 2022
+category: web
+language: Ruby
+solution_language: None  # crafted .tar archive + write-up
+difficulty: easy
+source: https://github.com/DownUnderCTF/Challenges_2022_Public/tree/main/web/no-symlink

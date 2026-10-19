@@ -1,0 +1,11 @@
+id: "0110"
+name: migurimental
+event: SekaiCTF 2026
+year: 2026
+category: web
+language: JavaScript
+solution_language: None  # solution withheld
+difficulty: easy  # SekaiCTF 1⟡ (Easy)
+notes: "Next.js apps behind nginx; 0-day challenge"
+source: https://github.com/project-sekai-ctf/sekaictf-2026/tree/main/web/migurimental
+no_solution: true  # solution/solve.py is empty (0-day kept private until patched)

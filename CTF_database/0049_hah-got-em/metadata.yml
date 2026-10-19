@@ -1,0 +1,10 @@
+id: "0049"
+name: hah-got-em
+event: DownUnderCTF 2024
+year: 2024
+category: web
+language: Go
+solution_language: [Shell, HTML]
+difficulty: easy
+notes: "Stock Gotenberg 8.0.3 container, no custom server code"
+source: https://github.com/DownUnderCTF/Challenges_2024_Public/tree/main/web/hah-got-em

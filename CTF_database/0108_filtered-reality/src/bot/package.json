@@ -1,0 +1,10 @@
+{
+  "name": "archivist-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Archivist — headless moderation sweeper for The Archive",
+  "main": "bot.js",
+  "dependencies": {
+    "puppeteer": "23.10.4"
+  }
+}

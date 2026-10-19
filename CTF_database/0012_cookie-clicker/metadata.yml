@@ -1,0 +1,10 @@
+id: "0012"
+name: cookie-clicker
+event: DownUnderCTF 2020
+year: 2020
+category: web
+language: TypeScript
+solution_language: JavaScript  # HTML page using the Firebase JS SDK
+difficulty: medium
+notes: "Angular frontend with a Firebase backend"
+source: https://github.com/DownUnderCTF/Challenges_2020_Public/tree/main/web/cookie-clicker

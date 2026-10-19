@@ -1,0 +1,10 @@
+id: "0051"
+name: prisoner-processor
+event: DownUnderCTF 2024
+year: 2024
+category: web
+language: TypeScript
+solution_language: Python
+difficulty: hard
+notes: "Bun runtime"
+source: https://github.com/DownUnderCTF/Challenges_2024_Public/tree/main/web/prisoner-processor

@@ -1,0 +1,9 @@
+id: "0036"
+name: university-of-straya-part1
+event: DownUnderCTF 2022
+year: 2022
+category: web
+language: Python
+solution_language: [Python, Java]
+difficulty: medium
+source: https://github.com/DownUnderCTF/Challenges_2022_Public/tree/main/web/university-of-straya-part1

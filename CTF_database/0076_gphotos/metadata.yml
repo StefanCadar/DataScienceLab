@@ -1,0 +1,9 @@
+id: "0076"
+name: gphotos
+event: Google CTF 2019 Quals
+year: 2019
+category: web
+language: PHP
+solution_language: None  # crafted .jpg files
+difficulty: unknown  # not stated in the Google CTF repo
+source: https://github.com/google/google-ctf/tree/main/2019/quals/web-gphotos

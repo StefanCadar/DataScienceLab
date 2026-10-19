@@ -1,0 +1,10 @@
+id: "0074"
+name: bnv
+event: Google CTF 2019 Quals
+year: 2019
+category: web
+language: Python
+solution_language: None  # no solution published
+difficulty: unknown  # not stated in the Google CTF repo
+source: https://github.com/google/google-ctf/tree/main/2019/quals/web-bnv
+no_solution: true  # no solution published in the repo

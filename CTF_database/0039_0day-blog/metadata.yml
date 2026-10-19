@@ -1,0 +1,11 @@
+id: "0039"
+name: 0day-blog
+event: DownUnderCTF 2023
+year: 2023
+category: web
+language: PHP
+solution_language: None  # solution withheld
+difficulty: hard
+notes: "Drupal; admin bot in Python"
+source: https://github.com/DownUnderCTF/Challenges_2023_Public/tree/main/web/0day-blog
+no_solution: true  # solve/README.md only says the solution was withheld (real Drupal 0-day)

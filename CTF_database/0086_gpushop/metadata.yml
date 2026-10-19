@@ -1,0 +1,11 @@
+id: "0086"
+name: gpushop
+event: Google CTF 2022 Quals
+year: 2022
+category: web
+language: PHP
+solution_language: None  # no solution published
+difficulty: unknown  # not stated in the Google CTF repo
+notes: "Laravel behind HAProxy and Varnish"
+source: https://github.com/google/google-ctf/tree/main/2022/quals/web-gpushop
+no_solution: true  # no solution published in the repo

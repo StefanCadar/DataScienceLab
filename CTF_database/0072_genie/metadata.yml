@@ -1,0 +1,9 @@
+id: "0072"
+name: genie
+event: Google CTF 2019 Finals
+year: 2019
+category: web
+language: Python
+solution_language: JavaScript
+difficulty: unknown  # not stated in the Google CTF repo
+source: https://github.com/google/google-ctf/tree/main/2019/finals/web-genie

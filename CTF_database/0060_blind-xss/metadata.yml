@@ -1,0 +1,10 @@
+id: "0060"
+name: blind-xss
+event: Google CTF 2018 Finals
+year: 2018
+category: web
+language: Python
+solution_language: None  # no solution published
+difficulty: unknown  # not stated in the Google CTF repo
+source: https://github.com/google/google-ctf/tree/main/2018/finals/web-blind-xss
+no_solution: true  # no solution published in the repo

@@ -1,0 +1,10 @@
+id: "0084"
+name: letschat
+event: Google CTF 2021 Quals
+year: 2021
+category: web
+language: Go
+solution_language: None  # write-up only
+difficulty: unknown  # not stated in the Google CTF repo
+notes: "Includes web-letschatmessages as src/messages; server in src/server"
+source: https://github.com/google/google-ctf/tree/main/2021/quals/web-letschatserver

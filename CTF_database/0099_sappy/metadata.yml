@@ -1,0 +1,10 @@
+id: "0099"
+name: sappy
+event: Google CTF 2024 Quals
+year: 2024
+category: web
+language: JavaScript
+solution_language: JavaScript
+difficulty: unknown  # not stated in the Google CTF repo
+notes: "Node.js; includes web-sappy-bot as src/bot"
+source: https://github.com/google/google-ctf/tree/main/2024/quals/web-sappy

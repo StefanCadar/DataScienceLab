@@ -1,0 +1,9 @@
+id: "0052"
+name: sniffy
+event: DownUnderCTF 2024
+year: 2024
+category: web
+language: PHP
+solution_language: Python
+difficulty: easy
+source: https://github.com/DownUnderCTF/Challenges_2024_Public/tree/main/web/sniffy

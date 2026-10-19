@@ -1,0 +1,10 @@
+id: "0014"
+name: leggos
+event: DownUnderCTF 2020
+year: 2020
+category: web
+language: None
+solution_language: None  # write-up only
+difficulty: beginner
+notes: "Static HTML/JS served by Apache httpd"
+source: https://github.com/DownUnderCTF/Challenges_2020_Public/tree/main/web/leggos

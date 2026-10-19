@@ -1,0 +1,11 @@
+id: "0062"
+name: mitigator
+event: Google CTF 2018 Finals
+year: 2018
+category: web
+language: Python
+solution_language: None  # no solution published
+difficulty: unknown  # not stated in the Google CTF repo
+notes: "Google App Engine (python37)"
+source: https://github.com/google/google-ctf/tree/main/2018/finals/web-mitigator
+no_solution: true  # no solution published in the repo

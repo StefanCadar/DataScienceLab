@@ -1,0 +1,10 @@
+id: "0103"
+name: mythos
+event: Google CTF 2025 Quals
+year: 2025
+category: web
+language: [Python, Perl]
+solution_language: Python
+difficulty: unknown  # not stated in the Google CTF repo
+notes: "Includes web-mythos-perl as src/perl; Python app in src/python"
+source: https://github.com/google/google-ctf/tree/main/2025/quals/web-mythos-python

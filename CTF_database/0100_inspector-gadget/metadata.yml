@@ -1,0 +1,10 @@
+id: "0100"
+name: inspector-gadget
+event: Google CTF 2025 Quals
+year: 2025
+category: web
+language: Java
+solution_language: [Java, Shell]
+difficulty: unknown  # not stated in the Google CTF repo
+notes: "Patched Stanford CoreNLP server"
+source: https://github.com/google/google-ctf/tree/main/2025/quals/web-inspector-gadget

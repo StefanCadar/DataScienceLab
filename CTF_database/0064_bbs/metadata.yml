@@ -1,0 +1,10 @@
+id: "0064"
+name: bbs
+event: Google CTF 2018 Quals
+year: 2018
+category: web
+language: PHP
+solution_language: None  # no solution published
+difficulty: unknown  # not stated in the Google CTF repo
+source: https://github.com/google/google-ctf/tree/main/2018/quals/web-bbs
+no_solution: true  # no solution published in the repo

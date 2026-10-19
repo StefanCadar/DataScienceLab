@@ -1,0 +1,9 @@
+id: "0009"
+name: sodium
+event: DownUnderCTF 2025
+year: 2025
+category: web
+language: Python
+solution_language: Python
+difficulty: hard
+source: https://github.com/DownUnderCTF/Challenges_2025_Public/tree/main/web/sodium

@@ -1,0 +1,10 @@
+id: "0107"
+name: EnD
+event: SekaiCTF 2026
+year: 2026
+category: web
+language: [JavaScript, Python]
+solution_language: JavaScript
+difficulty: hard  # SekaiCTF 4⟡ (Expert)
+notes: "Node.js proxy and admin bot; Python API"
+source: https://github.com/project-sekai-ctf/sekaictf-2026/tree/main/web/EnD

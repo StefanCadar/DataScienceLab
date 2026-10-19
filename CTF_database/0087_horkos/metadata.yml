@@ -1,0 +1,11 @@
+id: "0087"
+name: horkos
+event: Google CTF 2022 Quals
+year: 2022
+category: web
+language: JavaScript
+solution_language: None  # no solution published
+difficulty: unknown  # not stated in the Google CTF repo
+notes: "Node.js"
+source: https://github.com/google/google-ctf/tree/main/2022/quals/web-horkos
+no_solution: true  # no solution published in the repo

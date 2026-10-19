@@ -1,0 +1,9 @@
+id: "0027"
+name: x1337_sk1d_r3p0rt3r
+event: DownUnderCTF 2021
+year: 2021
+category: web
+language: Python
+solution_language: None  # write-up only
+difficulty: medium
+source: https://github.com/DownUnderCTF/Challenges_2021_Public/tree/main/web/x1337_sk1d_r3p0rt3r

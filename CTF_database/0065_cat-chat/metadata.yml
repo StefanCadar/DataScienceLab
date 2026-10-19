@@ -1,0 +1,11 @@
+id: "0065"
+name: cat-chat
+event: Google CTF 2018 Quals
+year: 2018
+category: web
+language: JavaScript
+solution_language: None  # no solution published
+difficulty: unknown  # not stated in the Google CTF repo
+notes: "Node.js on Google App Engine"
+source: https://github.com/google/google-ctf/tree/main/2018/quals/web-cat-chat
+no_solution: true  # no solution published in the repo

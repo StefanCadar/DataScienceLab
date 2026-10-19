@@ -1,0 +1,10 @@
+id: "0037"
+name: university-of-straya-part2
+event: DownUnderCTF 2022
+year: 2022
+category: web
+language: Python
+solution_language: [Python, Java]
+difficulty: medium
+notes: "Same target as part 1; src and solve copied from part 1"
+source: https://github.com/DownUnderCTF/Challenges_2022_Public/tree/main/web/university-of-straya-part2

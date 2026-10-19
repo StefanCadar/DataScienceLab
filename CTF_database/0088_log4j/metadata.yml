@@ -1,0 +1,11 @@
+id: "0088"
+name: log4j
+event: Google CTF 2022 Quals
+year: 2022
+category: web
+language: [Python, Java]
+solution_language: None  # no solution published
+difficulty: unknown  # not stated in the Google CTF repo
+notes: "Python web frontend; vulnerable Java chatbot using log4j"
+source: https://github.com/google/google-ctf/tree/main/2022/quals/web-log4j
+no_solution: true  # no solution published in the repo

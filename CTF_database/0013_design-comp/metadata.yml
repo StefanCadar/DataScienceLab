@@ -1,0 +1,9 @@
+id: "0013"
+name: design-comp
+event: DownUnderCTF 2020
+year: 2020
+category: web
+language: Python
+solution_language: [Python, JavaScript]
+difficulty: hard
+source: https://github.com/DownUnderCTF/Challenges_2020_Public/tree/main/web/design-comp

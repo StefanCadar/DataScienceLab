@@ -1,0 +1,11 @@
+id: "0057"
+name: b2p
+event: Google CTF 2017 Quals
+year: 2017
+category: web
+language: Python
+solution_language: None  # no solution published
+difficulty: unknown  # not stated in the Google CTF repo
+notes: "Google App Engine (python27)"
+source: https://github.com/google/google-ctf/tree/main/2017/quals/2017-web-b2p
+no_solution: true  # no solution published in the repo

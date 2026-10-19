@@ -1,0 +1,11 @@
+id: "0101"
+name: js-safe-6
+event: Google CTF 2025 Quals
+year: 2025
+category: web
+language: None
+solution_language: None  # no solution published
+difficulty: unknown  # not stated in the Google CTF repo
+notes: "Client-side JavaScript reversing; static page"
+source: https://github.com/google/google-ctf/tree/main/2025/quals/web-js-safe-6
+no_solution: true  # no solution published in the repo

@@ -1,0 +1,10 @@
+id: "0007"
+name: off_dah_rails_m8
+event: DownUnderCTF 2025
+year: 2025
+category: web
+language: [Ruby, Go]
+solution_language: Python
+difficulty: hard
+notes: "Ruby on Rails app behind a Go gateway"
+source: https://github.com/DownUnderCTF/Challenges_2025_Public/tree/main/web/off_dah_rails_m8

@@ -1,0 +1,9 @@
+id: "0040"
+name: actually-proxed
+event: DownUnderCTF 2023
+year: 2023
+category: web
+language: Go
+solution_language: Shell
+difficulty: easy
+source: https://github.com/DownUnderCTF/Challenges_2023_Public/tree/main/web/actually-proxed

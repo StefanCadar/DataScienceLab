@@ -1,0 +1,9 @@
+id: "0011"
+name: circlespace
+event: DownUnderCTF 2020
+year: 2020
+category: web
+language: Python
+solution_language: Python
+difficulty: medium
+source: https://github.com/DownUnderCTF/Challenges_2020_Public/tree/main/web/circlespace

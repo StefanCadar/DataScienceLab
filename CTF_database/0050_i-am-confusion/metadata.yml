@@ -1,0 +1,9 @@
+id: "0050"
+name: i-am-confusion
+event: DownUnderCTF 2024
+year: 2024
+category: web
+language: JavaScript
+solution_language: None  # write-up only
+difficulty: medium
+source: https://github.com/DownUnderCTF/Challenges_2024_Public/tree/main/web/i-am-confusion

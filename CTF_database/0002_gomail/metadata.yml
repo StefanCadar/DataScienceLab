@@ -1,0 +1,9 @@
+id: "0002"
+name: gomail
+event: DownUnderCTF 2025
+year: 2025
+category: web
+language: Go
+solution_language: Python
+difficulty: easy
+source: https://github.com/DownUnderCTF/Challenges_2025_Public/tree/main/web/gomail
