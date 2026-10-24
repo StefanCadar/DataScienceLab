@@ -1,0 +1,9 @@
+id: "0123"
+name: htmlsandbox
+event: SekaiCTF 2024
+year: 2024
+category: web
+language: JavaScript
+solution_language: Python
+difficulty: hard  # SekaiCTF difficulty: Master (5)
+source: https://github.com/project-sekai-ctf/sekaictf-2024/tree/main/web/htmlsandbox

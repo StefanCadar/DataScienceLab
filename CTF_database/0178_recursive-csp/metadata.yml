@@ -1,0 +1,9 @@
+id: "0178"
+name: recursive-csp
+event: DiceCTF 2023
+year: 2023
+category: web
+language: PHP
+solution_language: Rust
+difficulty: unknown  # not stated in the source repo
+source: https://github.com/dicegang/dicectf-2023-challenges/tree/main/web/recursive-csp

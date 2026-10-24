@@ -1,0 +1,9 @@
+id: "0121"
+name: scanner-service
+event: SekaiCTF 2023
+year: 2023
+category: web
+language: Ruby
+solution_language: Python
+difficulty: easy  # SekaiCTF difficulty: Easy (1)
+source: https://github.com/project-sekai-ctf/sekaictf-2023/tree/main/web/scanner-service

@@ -1,0 +1,9 @@
+id: "0126"
+name: ndwpp
+event: SekaiCTF 2024
+year: 2024
+category: web
+language: [PHP, JavaScript]
+solution_language: [PHP, Python]
+difficulty: hard  # SekaiCTF difficulty: Expert (4)
+source: https://github.com/project-sekai-ctf/sekaictf-2024/tree/main/web/ndwpp

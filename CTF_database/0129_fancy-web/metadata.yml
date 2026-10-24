@@ -1,0 +1,9 @@
+id: "0129"
+name: fancy-web
+event: SekaiCTF 2025
+year: 2025
+category: web
+language: PHP
+solution_language: [Python, PHP]
+difficulty: medium  # SekaiCTF difficulty: 2⯁ (Normal)
+source: https://github.com/project-sekai-ctf/sekaictf-2025/tree/main/web/fancy-web

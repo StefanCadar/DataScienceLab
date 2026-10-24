@@ -1,0 +1,9 @@
+id: "0124"
+name: intruder
+event: SekaiCTF 2024
+year: 2024
+category: web
+language: JavaScript
+solution_language: Python
+difficulty: hard  # SekaiCTF difficulty: Hard (3)
+source: https://github.com/project-sekai-ctf/sekaictf-2024/tree/main/web/intruder
