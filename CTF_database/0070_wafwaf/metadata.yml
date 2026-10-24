@@ -4,7 +4,7 @@ event: Google CTF 2019 Beginners Quest
 year: 2019
 category: web
 language: Python
-solution_language: None  # no solution published
+solution_language: Python
 difficulty: beginner  # Google CTF Beginners Quest
 source: https://github.com/google/google-ctf/tree/main/2019/beginners/web-wafwaf
-no_solution: true  # no solution published in the repo
+solution_note: "UNION SQLi WAF-bypass; verified end-to-end locally (Flask + seeded schema.sql)"
