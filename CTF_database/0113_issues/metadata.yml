@@ -1,0 +1,9 @@
+id: "0113"
+name: issues
+event: SekaiCTF 2022
+year: 2022
+category: web
+language: Python
+solution_language: None
+difficulty: unknown  # not stated in the source repo
+source: https://github.com/project-sekai-ctf/sekaictf-2022/tree/main/web/issues

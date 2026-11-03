@@ -1,0 +1,9 @@
+id: "0114"
+name: obligatory-calc
+event: SekaiCTF 2022
+year: 2022
+category: web
+language: JavaScript
+solution_language: None
+difficulty: unknown  # not stated in the source repo
+source: https://github.com/project-sekai-ctf/sekaictf-2022/tree/main/web/obligatory-calc

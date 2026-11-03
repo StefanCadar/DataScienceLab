@@ -1,0 +1,9 @@
+id: "0136"
+name: jnotes
+event: DiceCTF 2023
+year: 2023
+category: web
+language: Java
+solution_language: None
+difficulty: unknown  # not stated in the source repo
+source: https://github.com/dicegang/dicectf-2023-challenges/tree/main/web/jnotes

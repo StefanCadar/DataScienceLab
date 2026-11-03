@@ -1,0 +1,9 @@
+id: "0115"
+name: safelist
+event: SekaiCTF 2022
+year: 2022
+category: web
+language: JavaScript
+solution_language: None
+difficulty: unknown  # not stated in the source repo
+source: https://github.com/project-sekai-ctf/sekaictf-2022/tree/main/web/safelist

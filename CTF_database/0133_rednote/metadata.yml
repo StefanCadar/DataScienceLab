@@ -1,0 +1,9 @@
+id: "0133"
+name: rednote
+event: SekaiCTF 2025
+year: 2025
+category: web
+language: JavaScript
+solution_language: None
+difficulty: hard  # SekaiCTF difficulty: 4⯁ (Expert)
+source: https://github.com/project-sekai-ctf/sekaictf-2025/tree/main/web/rednote

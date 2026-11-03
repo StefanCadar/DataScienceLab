@@ -1,0 +1,9 @@
+id: "0128"
+name: captivating-canvas-contraption
+event: SekaiCTF 2025
+year: 2025
+category: web
+language: [JavaScript, TypeScript]
+solution_language: TypeScript
+difficulty: hard  # SekaiCTF difficulty: 4⯁ (Expert)
+source: https://github.com/project-sekai-ctf/sekaictf-2025/tree/main/web/captivating-canvas-contraption
