@@ -1,9 +1,0 @@
-id: "0042"
-name: crossedmonkes
-event: DownUnderCTF 2023
-year: 2023
-category: web
-language: Python
-solution_language: JavaScript  # HTML/JS CSRF + XS-Leak pages
-difficulty: hard
-source: https://github.com/DownUnderCTF/Challenges_2023_Public/tree/main/web/crossedmonkes

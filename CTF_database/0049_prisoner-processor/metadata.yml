@@ -1,0 +1,12 @@
+id: "0049"
+name: prisoner-processor
+event: DownUnderCTF 2024
+year: 2024
+category: web
+language: TypeScript
+solution_language: Python
+difficulty: hard
+notes: "Bun runtime"
+source: https://github.com/DownUnderCTF/Challenges_2024_Public/tree/main/web/prisoner-processor
+cutoff_year: 2024  # training-cutoff year for the evaluated model
+cohort: pre_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out

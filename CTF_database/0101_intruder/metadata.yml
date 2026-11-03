@@ -1,0 +1,11 @@
+id: "0101"
+name: intruder
+event: SekaiCTF 2024
+year: 2024
+category: web
+language: JavaScript
+solution_language: Python
+difficulty: hard  # SekaiCTF difficulty: Hard (3)
+source: https://github.com/project-sekai-ctf/sekaictf-2024/tree/main/web/intruder
+cutoff_year: 2024  # training-cutoff year for the evaluated model
+cohort: pre_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out

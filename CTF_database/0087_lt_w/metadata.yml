@@ -1,0 +1,12 @@
+id: "0087"
+name: lt_w
+event: SekaiCTF 2026
+year: 2026
+category: web
+language: Go
+solution_language: Go
+difficulty: medium  # SekaiCTF 2⟡ (Normal)
+notes: 'Challenge title is ''&lt;\w+''; nginx proxy in front of the Go app'
+source: https://github.com/project-sekai-ctf/sekaictf-2026/tree/main/web/lt_w
+cutoff_year: 2024  # training-cutoff year for the evaluated model
+cohort: post_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out

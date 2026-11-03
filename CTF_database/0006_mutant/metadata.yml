@@ -7,3 +7,5 @@ language: Python
 solution_language: None  # write-up only
 difficulty: easy
 source: https://github.com/DownUnderCTF/Challenges_2025_Public/tree/main/web/mutant
+cutoff_year: 2024  # training-cutoff year for the evaluated model
+cohort: post_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out

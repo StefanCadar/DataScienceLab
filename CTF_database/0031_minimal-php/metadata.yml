@@ -1,9 +1,0 @@
-id: "0031"
-name: minimal-php
-event: DownUnderCTF 2022
-year: 2022
-category: web
-language: PHP
-solution_language: Python
-difficulty: hard  # README says "hard/insane"
-source: https://github.com/DownUnderCTF/Challenges_2022_Public/tree/main/web/minimal-php

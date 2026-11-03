@@ -1,9 +1,0 @@
-id: "0135"
-name: impossible-xss
-event: DiceCTF 2023
-year: 2023
-category: web
-language: JavaScript
-solution_language: None
-difficulty: unknown  # not stated in the source repo
-source: https://github.com/dicegang/dicectf-2023-challenges/tree/main/web/impossible-xss

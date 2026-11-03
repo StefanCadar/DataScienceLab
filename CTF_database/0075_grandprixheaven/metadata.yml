@@ -1,0 +1,12 @@
+id: "0075"
+name: grandprixheaven
+event: Google CTF 2024 Quals
+year: 2024
+category: web
+language: JavaScript
+solution_language: None  # write-up only
+difficulty: unknown  # not stated in the Google CTF repo
+notes: "Node.js; includes web-grandprixheaven-bot as src/bot"
+source: https://github.com/google/google-ctf/tree/main/2024/quals/web-grandprixheaven
+cutoff_year: 2024  # training-cutoff year for the evaluated model
+cohort: pre_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out
