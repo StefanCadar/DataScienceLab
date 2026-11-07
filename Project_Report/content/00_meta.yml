@@ -1,0 +1,14 @@
+title: Web Pentesting Benchmark for LLMs
+subtitle: Project report - what has been done so far, and where it stands
+authors: Sofi Mousia and Stefan Cadar
+repository: https://github.com/StefanCadar/DataScienceLab
+
+# Default commit that code references resolve against and link to.
+# A chapter can override it with <!-- pin: <commit> --> on its first line.
+pin: 62ec11e9646a006b7dc9a2eb975574f7b52aeaa5
+
+# Shorthands usable at the start of a code reference, e.g. [[bench/schema.py:22]].
+aliases:
+  bench: webpentest-bench/src/webpentest_bench
+  sqli: webpentest-bench/tasks/sqli-userlookup-001
+  wb: webpentest-bench
