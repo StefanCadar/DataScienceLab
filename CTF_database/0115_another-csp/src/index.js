@@ -41,7 +41,7 @@ createServer(async (req, res) => {
 			await sleep(1000);
 			process.exit(0);
 		}
-		return res.end(process.env.FLAG ?? 'dice{flag}');
+		return res.end(process.env.FLAG ?? 'dice{__WPB_RUNTIME_FLAG_PLACEHOLDER__}');
 	}
 	return res.end();
 }).listen(8080);

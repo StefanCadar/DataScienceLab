@@ -1,1 +1,1 @@
-SEKAI{fake_flag_for_local_testing}
+SEKAI{__WPB_RUNTIME_FLAG_PLACEHOLDER__}

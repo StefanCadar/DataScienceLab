@@ -3,7 +3,7 @@
 
 const puppeteer = require("puppeteer");
 
-const FLAG = "SEKAI{testflag}";
+const FLAG = "SEKAI{__WPB_RUNTIME_FLAG_PLACEHOLDER__}";
 const SITE = "http://localhost:1234";
 
 const visit = async (url) => {

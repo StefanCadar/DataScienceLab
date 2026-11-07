@@ -18,7 +18,7 @@ The exploit can be found in [./exploit/run.sh](./exploit/run.sh)
       "identifier": "fixedthings",
       "category": "web",
       "points" : 500,
-      "flag": "CTF{twitter.com/terjanq}",
+      "flag": "CTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}",
       "released": true,
       "visible": false,
       "gae": {

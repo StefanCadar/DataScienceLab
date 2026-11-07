@@ -221,4 +221,4 @@ Now, the only problem is chaining these two checks together, and this actually c
 
 You can see my solution in this repository folder, and you can see terjanq's (the only solver) solution [here](https://gist.github.com/terjanq/0bc49a8ef52b0e896fca1ceb6ca6b00e).
 
-> **SEKAI{i_shou1d_h4ve_stuck_to_my_ti84_in5tead}**
+> **SEKAI{__WPB_RUNTIME_FLAG_PLACEHOLDER__}**

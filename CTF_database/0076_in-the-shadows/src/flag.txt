@@ -1,1 +1,1 @@
-CTF{itisquitechallengingtowriteacsssanitizer}
+CTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}

@@ -15,7 +15,7 @@ services:
             - PORT=80
             - NODE_ENV=production
             - JWT_SECRET=ab867d40849a35db716866e823411cac8f876edb
-            - FLAG=DUCTF{n0sql1_1s_th3_new_5qli}
+            - FLAG=DUCTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}
         depends_on:
             - mongo
     mongo:

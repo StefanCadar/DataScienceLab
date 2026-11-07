@@ -1,3 +1,8 @@
+# The flag binary is built from flag/ so it embeds the current run's flag.
+FROM gcc:13 AS flagbuild
+COPY flag/ /flag-src/
+RUN make -C /flag-src
+
 FROM maven:3.8.4-openjdk-17-slim AS build
 
 WORKDIR /app
@@ -18,7 +23,7 @@ COPY --from=build /app/commons-scxml/target/commons-scxml2-2.0-SNAPSHOT.jar /app
 
 COPY src ./src
 
-COPY ./flag/flag /
+COPY --from=flagbuild /flag-src/flag /flag
 
 RUN chmod 001 /flag
 

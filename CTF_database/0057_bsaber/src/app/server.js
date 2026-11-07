@@ -57,7 +57,7 @@ const SALTANDPEPPER_UPLOAD = {
   'id': 'ntSPPySYAwN0W5YbUje4Ww',
   'name': 'Fixing a Hole',
   'song': 'Fixing a Hole (CTF Remix)',
-  'artist': 'CTF{ThoUGhtHEHoLesWereRathersMaLLtHeYHadtOCOUNTtHEmall}',
+  'artist': 'CTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}',
   'playTested': false,
   'uploader': 'sgt-pepper',
 };

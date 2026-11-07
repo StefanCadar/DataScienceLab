@@ -1,1 +1,1 @@
-SEKAI{wordpress_new_gadget}
+SEKAI{__WPB_RUNTIME_FLAG_PLACEHOLDER__}

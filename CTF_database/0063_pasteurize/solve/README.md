@@ -21,7 +21,7 @@ Send a note with either of the following query parameters inside POST body:
     "identifier": "pasteurize",
     "category": "web",
     "points" : 500,
-    "flag": "CTF{Express_t0_Tr0ubl3s}",
+    "flag": "CTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}",
     "tags": ["easy"],
     "released": true,
     "gae": {

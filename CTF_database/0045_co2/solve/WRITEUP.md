@@ -44,5 +44,5 @@ Using the feedback mechanism we can simply craft the following payload and overw
 ``` 
 Querying the /get_flag environment will now show the flag.
 ```
-DUCTF{_cl455_p0lluti0n_ftw_}
+DUCTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}
 ```

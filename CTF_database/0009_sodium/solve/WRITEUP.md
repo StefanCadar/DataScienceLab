@@ -241,5 +241,5 @@ python3 solve.py
 [+] No response received from the server. Payload likely successfully smuggled for whitelisting: 10.104.2.105
 [*] Fetching flag...
 [+] Caused an error successfully
-[+] Flag: DUCTF{th3y_s33_m3_smuggl1ng_4nd_ch41n1ng}
+[+] Flag: DUCTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}
 ```

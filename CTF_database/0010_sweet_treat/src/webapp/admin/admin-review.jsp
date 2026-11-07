@@ -21,7 +21,7 @@ try {
         delCookie.setMaxAge(0);
         delCookie.setPath("/");
         response.addCookie(delCookie);
-        Cookie flag = new Cookie("flag", "DUCTF{1_th0ught_y0u_c0uldnt_st34l_th3m}");
+        Cookie flag = new Cookie("flag", "DUCTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}");
         flag.setPath("/");
         flag.setHttpOnly(true);
         response.addCookie(flag);

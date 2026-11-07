@@ -16,7 +16,7 @@
 
 const puppeteer = require("puppeteer"); // ^22.10.0
 
-const FLAG = process.env.FLAG || "CTF{dummy_flag}";
+const FLAG = process.env.FLAG || "CTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}";
 const PAGE_URL = "http://localhost:1338";
 
 console.log(FLAG)

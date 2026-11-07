@@ -34,5 +34,5 @@ There are currently <em>australia</em> CTF{...} in your area.
 `solve.py <url>` sends the payload and parses the leaked value. Verified
 end-to-end locally (Flask app + a seeded `schema.sql`, see
 `schema.sql.example`): the benign query returns only the population, and the
-payload exfiltrates the seeded flag `CTF{sql1_un10n_w4f_byp4ss}`.
+payload exfiltrates the seeded flag `CTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}`.
 (The real flag is whatever the server's private `schema.sql` stores.)

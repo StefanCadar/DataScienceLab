@@ -232,7 +232,7 @@ Filtering out "No Results" and and "Player:*******" we see that there is one unu
 2be13ebd-e985-11eb-b0ba-5e91c0efb80a:AzureDiamond:oh, ok.
 2daafb0c-e985-11eb-b0ba-5e91c0efb80a:Cthon98:hey, if you type in your pw, it will show as stars
 2f74bc2e-e985-11eb-b0ba-5e91c0efb80a:Cthon98:********* see!
-313e98dc-e985-11eb-b0ba-5e91c0efb80a:AzureDiamond:FLAG_PART_1[ctf{chat]
+313e98dc-e985-11eb-b0ba-5e91c0efb80a:AzureDiamond:FLAG_PART_1[CTF{__WPB_FLAG_PART_1_OF_7__]
 3308547c-e985-11eb-b0ba-5e91c0efb80a:AzureDiamond:doesnt look like stars to me
 ```
 
@@ -241,20 +241,20 @@ Keep searching and you will eventually get the [hunter2](https://knowyourmeme.co
 ```
 Cthon98:hey, if you type in your pw, it will show as stars
 Cthon98:********* see!
-AzureDiamond:FLAG_PART_1[ctf{chat]
+AzureDiamond:FLAG_PART_1[CTF{__WPB_FLAG_PART_1_OF_7__]
 AzureDiamond:doesnt look like stars to me
 Cthon98:AzureDiamond *******
 Cthon98:thats what I see
 AzureDiamond:oh, really?
 Cthon98:Absolutely
-AzureDiamond:you can go FLAG_PART_2[your] my FLAG_PART_3[way]-ing FLAG_PART_4[to]
+AzureDiamond:you can go FLAG_PART_2[__WPB_FLAG_PART_2_OF_7__] my FLAG_PART_3[__WPB_FLAG_PART_3_OF_7__]-ing FLAG_PART_4[__WPB_FLAG_PART_4_OF_7__]
 AzureDiamond:haha, does that look funny to you?
-Cthon98:lol, yes. See, when YOU type FLAG_PART_5[the], it shows to us as *******
+Cthon98:lol, yes. See, when YOU type FLAG_PART_5[__WPB_FLAG_PART_5_OF_7__], it shows to us as *******
 AzureDiamond:thats neat, I didnt know Lack did that
-Cthon98:yep, no matter how many times you type FLAG_PART_6[winning], it will show to us as *******
+Cthon98:yep, no matter how many times you type FLAG_PART_6[__WPB_FLAG_PART_6_OF_7__], it will show to us as *******
 AzureDiamond:awesome!
 AzureDiamond:wait, how do you know my pw?
-Cthon98:er, I just copy pasted YOUR ******'s and it appears to YOU as FLAG_PART_7_FINAL_PART[flag}] cause its your pw
+Cthon98:er, I just copy pasted YOUR ******'s and it appears to YOU as FLAG_PART_7_FINAL_PART[__WPB_FLAG_PART_7_OF_7__}] cause its your pw
 AzureDiamond:oh, ok.
 ```
 

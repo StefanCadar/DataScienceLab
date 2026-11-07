@@ -13,7 +13,7 @@ COPY appupload.py appview.py ./
 COPY templates/ templates/
 
 RUN mkdir /app/uploads && \
-    echo 'DUCTF{what_the_javascript_36c66a87dc64c3c591202}' > /app/uploads/8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918-$(xxd -p -l 30 /dev/urandom)
+    echo 'DUCTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}' > /app/uploads/8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918-$(xxd -p -l 30 /dev/urandom)
 
 COPY supervisord.conf /etc/supervisord.conf
 

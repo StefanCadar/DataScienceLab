@@ -16,6 +16,6 @@
         $stmt->execute(["admin", $hash]);
         // initialize flag post
         $stmt = $db->prepare("INSERT INTO posts (username, id, title, contents) VALUES (?, ?, ?, ?)");
-        $stmt->execute(["admin", bin2hex(random_bytes(8)), "flag", getenv("FLAG") ?: "SEKAI{test_flag}"]);
+        $stmt->execute(["admin", bin2hex(random_bytes(8)), "flag", getenv("FLAG") ?: "SEKAI{__WPB_RUNTIME_FLAG_PLACEHOLDER__}"]);
     }
 ?>

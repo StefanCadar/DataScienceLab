@@ -98,5 +98,5 @@ XSS Payload:
 
 Flag:
 ```
-DUCTF{_1_d3cid3_wh4ts_esc4p3d_}
+DUCTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}
 ```

@@ -94,7 +94,7 @@ saveBlob('myDB', 'files', 'file1', myBlob)
 
 After executing the code the file was stored in `file:///tmp/firefox-userdata/storage/default/https+++terjanq.me^userContextId=6/idb/2774579512mByD.files/1`.
 
-After sending the bot to that URL it would send back the flag: **CTF{Loo!ong_longg_l1ve_the_XSSI!!}**
+After sending the bot to that URL it would send back the flag: **CTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}**
 
 ## Unintended solution
 

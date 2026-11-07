@@ -132,7 +132,7 @@ pub async fn game_route(tera: web::Data<Tera>, user: User) -> Result<HttpRespons
     if user.game.has_upgrade("Flag") {
         context.insert(
             "flag",
-            &std::env::var("FLAG").unwrap_or_else(|_| "flag{test_flag}".to_string()),
+            &std::env::var("FLAG").unwrap_or_else(|_| "SEKAI{__WPB_RUNTIME_FLAG_PLACEHOLDER__}".to_string()),
         );
     }
 

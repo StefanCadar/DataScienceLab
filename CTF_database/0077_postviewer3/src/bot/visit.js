@@ -11,7 +11,7 @@
 // WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 // See the License for the specific language governing permissions and
 // limitations under the License.
-const FLAG = process.env.FLAG || "CTF{dummy_flag}";
+const FLAG = process.env.FLAG || "CTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}";
 const PAGE_URL =
   process.env.PAGE_URL || "https://postviewer3-web.2024.ctfcompetition.com/";
 const crypto = require("crypto").webcrypto;

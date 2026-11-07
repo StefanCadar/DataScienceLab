@@ -1,1 +1,1 @@
-DUCTF{json_web_trickeryyy}
+DUCTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}

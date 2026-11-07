@@ -7,7 +7,7 @@
         $payload = $_GET["xss"];
     }
 
-    $flag = "SEKAI{test_flag}";
+    $flag = "SEKAI{__WPB_RUNTIME_FLAG_PLACEHOLDER__}";
     if (isset($_COOKIE["flag"]) && is_string($_COOKIE["flag"])) {
         $flag = $_COOKIE["flag"];
     }

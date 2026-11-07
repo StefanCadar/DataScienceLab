@@ -25,7 +25,7 @@ def has_access():
 def is_admin():
     if request.user.role in ["admin", "staff"]:
         return utils.json_response(
-            "DUCTF{iSs_t0_h0vSt0n_c4n_U_h3r3_uS_oR_r_w3_b31nG_r3dIrEcTeD!1!}"
+            "DUCTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}"
         )
     return utils.json_response(
         "Bugger off pleb",

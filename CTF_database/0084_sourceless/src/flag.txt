@@ -1,1 +1,1 @@
-CTF{Loo!ong_longg_l1ve_the_XSSI!!}
+CTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}

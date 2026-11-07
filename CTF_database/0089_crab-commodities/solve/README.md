@@ -162,6 +162,6 @@ It turns out that by donating all our money, and then racing getting a loan, we 
 
 Doing this, and then buying the "Flag" upgrade, we solve the challenge!
 
-> **SEKAI{rust_is_pretty_s4fe_but_n0t_safe_enough!!}**
+> **SEKAI{__WPB_RUNTIME_FLAG_PLACEHOLDER__}**
 
 You can find my two solve scripts (one to race the loan, and one to find the correct item to buy to overflow) in this folder.

@@ -1,1 +1,1 @@
-CTF{even_in_2025_charsetsAreTricky}
+CTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}

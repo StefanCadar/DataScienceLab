@@ -124,6 +124,6 @@ There is an obvious and detectable difference here! This attack essentially meas
 
 Using this modified XS-Leak, we can detect whether our HTML is on the page, and by extension, whether a certain character is alphabetically before or after the flag. This is all we need to leak the flag, character by character.
 
-> **SEKAI{xsleakyay}**
+> **SEKAI{__WPB_RUNTIME_FLAG_PLACEHOLDER__}**
 
 The solve script is in this repository folder.

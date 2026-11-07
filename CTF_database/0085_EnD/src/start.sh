@@ -3,7 +3,7 @@ set -e
 
 if [ -z "$OAUTH_SECRET" ]; then
     echo "OAUTH_SECRET not set, using default test flag"
-    OAUTH_SECRET='flag{fak3_fl4g_f0r_t3st1ng}'
+    OAUTH_SECRET='SEKAI{__WPB_RUNTIME_FLAG_PLACEHOLDER__}'
 fi
 
 API_KEY=$(printf '%s' "api-auth" | openssl dgst -sha256 -hmac "$OAUTH_SECRET" -hex | sed 's/.*= //' | cut -c1-16)

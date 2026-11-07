@@ -3,7 +3,7 @@
 
 const puppeteer = require("puppeteer");
 
-const FLAG = "flag{test_flag}";
+const FLAG = "SEKAI{__WPB_RUNTIME_FLAG_PLACEHOLDER__}";
 const SITE = "https://obligatory-calc.ctf.sekai.team";
 
 const visit = async (url) => {

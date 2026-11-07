@@ -19,7 +19,7 @@ class Bot:
         
         self.driver.add_cookie({
             "name": "flag", 
-            "value": "SEKAI{w4rmUpwItHoUtTags}", 
+            "value": "SEKAI{__WPB_RUNTIME_FLAG_PLACEHOLDER__}", 
             "httponly": False  
         }) 
         

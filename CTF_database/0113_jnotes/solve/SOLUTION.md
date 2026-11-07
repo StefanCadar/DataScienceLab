@@ -5,10 +5,10 @@
 - we can abuse this to smuggle the flag cookie into the note cookie and get it to render on the page
 - e.g. if we have 3 cookies: 
   - note=`"a`
-  - flag=`dice{flag}`
+  - flag=`dice{__WPB_RUNTIME_FLAG_PLACEHOLDER__}`
   - end=`b"`
-- and the browser sends the cookie header: `note="a; flag=dice{flag}; end=b";`
-- jetty will parse it as a single cookie: note=`a; flag=dice{flag}; end=b"`
+- and the browser sends the cookie header: `note="a; flag=dice{__WPB_RUNTIME_FLAG_PLACEHOLDER__}; end=b";`
+- jetty will parse it as a single cookie: note=`a; flag=dice{__WPB_RUNTIME_FLAG_PLACEHOLDER__}; end=b"`
 
 
 - So, the idea is to use our XSS to tamper with the cookies, but the problem is - how do we get the cookies to be in that order?
@@ -25,7 +25,7 @@ w = window.open('https://jnotes.mc.ax//')
 
 - this results in the sent cookiestr being something like
 ```
-note="a; note=Hello+world%21; flag=dice{test}; end=b" 
+note="a; note=Hello+world%21; flag=dice{__WPB_RUNTIME_FLAG_PLACEHOLDER__}; end=b" 
 ```
 - and from there, we can read the textarea on the page to retrieve the flag
 

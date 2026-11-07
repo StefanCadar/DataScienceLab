@@ -21,7 +21,7 @@ Author: Kegan Thorrez
 To change the flag
 
 ```
-echo -n 'CTF{new_flag}' > flag
+echo -n 'CTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}' > flag
 ```
 
 Then change the flag in the configs in empty-ls, since those are the configs

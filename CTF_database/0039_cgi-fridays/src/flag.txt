@@ -1,1 +1,1 @@
-DUCTF{s qqjust another perl hacker q and print ucfirst}
+DUCTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}

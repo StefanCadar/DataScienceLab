@@ -19,4 +19,4 @@ CREATE TABLE the_cfg (
     cfg_value VARCHAR(255)
 );
 
-INSERT INTO the_cfg (cfg_key, cfg_value) VALUES ("flag", "DUCTF{n0T_squar3spaCe_7o0N2kf1}");
+INSERT INTO the_cfg (cfg_key, cfg_value) VALUES ("flag", "DUCTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}");

@@ -14,5 +14,5 @@
         xor %rdi,%rdi
         syscall
 
-    flag: .ascii "SEKAI{}\n"
+    flag: .ascii "SEKAI{__WPB_RUNTIME_FLAG_PLACEHOLDER__}\n"
     .set flag_len, .-flag

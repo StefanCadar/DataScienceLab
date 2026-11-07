@@ -5,7 +5,7 @@ RUN apk add gcc musl-dev
 RUN cat <<EOF > getflag.c
 #include <stdio.h>
 int main() {
-    printf("DUCTF{35116296c07966e5f645dac55a0fe81c}\n");
+    printf("DUCTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}\n");
 }
 EOF
 RUN gcc -static getflag.c -o getflag

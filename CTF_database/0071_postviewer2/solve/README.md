@@ -93,7 +93,7 @@ Because of the blocked popups, a player had to find a way to redirect the top wi
 
 A full exploit with comments can be found [here](../solution/solve.html).
 
-**CTF{who_needs_popups_when_you_can_simply_have_it_all}**
+**CTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}**
 
 ## Closing thoughts
 

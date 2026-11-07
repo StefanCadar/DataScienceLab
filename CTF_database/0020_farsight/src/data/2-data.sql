@@ -20,7 +20,7 @@ INSERT INTO "user"(id, username, password) VALUES
 ALTER SEQUENCE user_id_seq RESTART WITH 16;
 
 INSERT INTO site(id, name, public, owner, config) VALUES
-(0,  'admin''s Site',         FALSE, 0,  '{"color": "red", "background": "#eeffcc", "flag": "DUCTF{5h0wINg_S3cREt_sch3m4S_spR1nGs_SITe_sUPeRVi5I0N_Sid3STeP-bdcf8179}"}'),
+(0,  'admin''s Site',         FALSE, 0,  '{"color": "red", "background": "#eeffcc", "flag": "DUCTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}"}'),
 (1,  'colonhayley''s Site',   FALSE, 1,  '{"color": "black", "background": "white"}'),
 (2,  'arojas''s Site',        FALSE, 2,  '{"color": "black", "background": "#ddd"}'),
 (3,  'jeremy16''s Site',      FALSE, 3,  '{"color": "red", "background": "#eeffcc"}'),

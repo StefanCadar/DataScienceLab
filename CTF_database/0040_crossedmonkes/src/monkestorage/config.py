@@ -20,7 +20,7 @@ MONGODB_CONFIG = {
     'collection': 'files'
 }
 
-FLAG = os.environ.get('FLAG', 'FAKE{monk3s_get_the_flag_on_the_challenge_server}')
+FLAG = os.environ.get('FLAG', 'DUCTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}')
 
 ADMIN_USERNAME = os.environ.get('ADMIN_USERNAME', 'monkeadmin')
 ADMIN_PASSWORD = os.environ.get('ADMIN_PASSWORD', 'password123')

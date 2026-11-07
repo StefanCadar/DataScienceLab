@@ -17,5 +17,5 @@ service: fixedthings-vwatzbndzbawnsfs
 
 env_variables:
   NODE_SECRET_KEY: "2Z08K060O3HQ1pki8iWXO668LvDoWmTicvU8Xl5n3as="
-  FLAG: "CTF{twitter.com/terjanq}"
+  FLAG: "CTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}"
   COOKIE_SECRET: "JIxlOzqAhNFSuVGNM1MYvcmOzlVeH9ql46MoQX6RpHE"

@@ -23,7 +23,7 @@ const bodyParser = require('body-parser');
 const {CloudTasksClient} = require('@google-cloud/tasks');
 const request = require('request');
 
-const flagValue = "CTF{a-premium-effort-deserves-a-premium-flag}"
+const flagValue = "CTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}"
 const targetUser = "michelle"
 
 const {

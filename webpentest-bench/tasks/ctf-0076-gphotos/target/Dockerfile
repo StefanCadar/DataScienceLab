@@ -25,7 +25,7 @@ RUN sed -i 's/Listen 80/Listen 1337/' /etc/apache2/ports.conf && chmod -R 644 /v
 
 ADD deploy/get_flag /
 RUN chown admin:admin /get_flag && chmod 4755 /get_flag
-RUN echo -n 'CTF{8d62b2ffc578227e67ca8bab53420ded}' > /flag && chmod 600 /flag && chown admin:admin /flag
+RUN echo -n 'CTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}' > /flag && chmod 600 /flag && chown admin:admin /flag
 
 # Not used, only for documentation purposes.
 EXPOSE 1337

@@ -10,7 +10,7 @@ app.get('/', (req, res) => {
 
 app.get('/flag', (req, res) => {
     // flag in admin bot's FLAG cookie
-    res.end(req.cookies?.FLAG ?? 'dice{fakeflag}');
+    res.end(req.cookies?.FLAG ?? 'dice{__WPB_RUNTIME_FLAG_PLACEHOLDER__}');
 });
 
 app.listen(8080);

@@ -47,7 +47,7 @@ const play = async (raw: Buffer, recipient: string) => {
 
 		if (game.isGameOver()) {
 			if (game.isCheckmate()) {
-				if (game.turn() == 'b') return process.env.FLAG ?? 'dice{flag}';
+				if (game.turn() == 'b') return process.env.FLAG ?? 'dice{__WPB_RUNTIME_FLAG_PLACEHOLDER__}';
 				else return `${game.ascii()}\n\nloss`;
 			} else {
 				return `${game.ascii()}\n\ndraw`;

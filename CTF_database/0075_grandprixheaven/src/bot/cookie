@@ -1,6 +1,6 @@
 {
   "name": "flag",
-  "value": "CTF{Car_go_FAST_hEART_Go_FASTER!!!}",
+  "value": "CTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}",
   "domain": "DOMAIN_SET_IN_DOCKERFILE",
   "url": "http://DOMAIN_SET_IN_DOCKERFILE/",
   "path": "/",

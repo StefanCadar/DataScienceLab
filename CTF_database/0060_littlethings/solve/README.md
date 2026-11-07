@@ -23,7 +23,7 @@ The exploit can be found in [./exploit/run.sh](./exploit/run.sh)
       "identifier": "littlethings",
       "category": "web",
       "points" : 500,
-      "flag": "CTF{When_the_w0rld_c0mes_t0_an_end_all_that_matters_are_these_little_things}",
+      "flag": "CTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}",
       "released": true,
       "gae": {
           "app_config": "app/app.yaml",

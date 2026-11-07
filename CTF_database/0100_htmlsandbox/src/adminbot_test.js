@@ -3,7 +3,7 @@
 
 const puppeteer = require("puppeteer");
 
-const FLAG = "SEKAI{test_flag}";
+const FLAG = "SEKAI{__WPB_RUNTIME_FLAG_PLACEHOLDER__}";
 const SITE = "https://htmlsandbox.chals.sekai.team";
 const target = process.argv[2];
 

@@ -1,6 +1,6 @@
 # js-safe-1 — Google CTF 2018 Beginners Quest
 
-**Flag:** `CTF{Passw0rd!}`
+**Flag:** `CTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}`
 
 ## Challenge
 A single HTML page (`js_safe_1.html`) is a "JS safe": you type a flag of the
@@ -25,7 +25,7 @@ return !env.h                                      # true iff every byte matched
 ```
 
 So the VM simply checks, byte-by-byte, that `SHA-256(<pw>) == SHA-256('Passw0rd!')`.
-Hence the password is **`Passw0rd!`** and the flag is **`CTF{Passw0rd!}`**.
+Hence the password is **`Passw0rd!`** and the flag is **`CTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}`**.
 
 ## Verification
 With `<pw> = Passw0rd!`, `key = SHA-256(<pw>)` and the page's `iv`/`secret`,

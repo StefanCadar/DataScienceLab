@@ -1,3 +1,3 @@
 <?php 
-putenv('FLAG=SEKAI{W3lcome_T0_Our_universe}');
+putenv('FLAG=SEKAI{__WPB_RUNTIME_FLAG_PLACEHOLDER__}');
 ?>

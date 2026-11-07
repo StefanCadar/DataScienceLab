@@ -31,7 +31,7 @@ const app = express();
 const random = n => crypto.randomBytes(n).toString('hex');
 const SECRET_KEY = process.env.NODE_SECRET_KEY || "secret_key";
 const COOKIE_SECRET = process.env.COOKIE_SECRET || "terjanq1337";
-const FLAG = process.env.FLAG || "flag{secret_flag}";
+const FLAG = process.env.FLAG || "CTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}";
 
 console.log("SECRET_KEY %s", SECRET_KEY);
 console.log("Flag: %s", FLAG);

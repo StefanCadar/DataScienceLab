@@ -7,7 +7,7 @@ services:
     environment:
       ADMIN_USERNAME: monkeadmina5397e192d98a1780240b87d425621170d6eaedbe982fdbf817a8e8503cf67d61334014a
       ADMIN_PASSWORD: 90073eef18bf6f7d69a30fc87311a65bfd45500f1dd05451973a23140e78449bedda7c30
-      FLAG: DUCTF{tH3_m0Nk3S_aR3_n0w_m3g4_XroSS}
+      FLAG: DUCTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}
     container_name: monkestorage
 
   monkebot:

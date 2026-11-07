@@ -20,7 +20,7 @@ const net = require("net");
 const BOT_TIMEOUT = process.env.BOT_TIMEOUT || 10 * 1000;
 const PAGE_URL =
   process.env.PAGE_URL || "https://game-arcade-web.2024.ctfcompetition.com/";
-const FLAG = process.env.FLAG || "ctf{dummy_flag}";
+const FLAG = process.env.FLAG || "ctf{__WPB_RUNTIME_FLAG_PLACEHOLDER__}";
 
 const sleep = (d) => new Promise((resolve) => setTimeout(resolve, d));
 (async function () {

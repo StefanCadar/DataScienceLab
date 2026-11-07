@@ -30,4 +30,4 @@ PHP variables can't use periods (`.`), but this variable name `sekai_game.run` i
 With some research, you'll discover that the left square bracket symbol (`[`) will be converted into `_`. But in older PHP versions (earlier than 8), if `[` and `.` appear together, the `.` won't properly escape due to [this weird bug](https://bugs.php.net/bug.php?id=81151). Therefore, the payload `?sekai[game.run` is valid.
 Bypassing `__wakeup`, the final exploit will be `?sekai[game.run=C:10:"Sekai_Game":0:{}`.
 
-The flag is `SEKAI{W3lcome_T0_Our_universe}`.
+The flag is `SEKAI{__WPB_RUNTIME_FLAG_PLACEHOLDER__}`.

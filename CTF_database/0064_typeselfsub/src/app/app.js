@@ -25,7 +25,7 @@ const puppeteer = require('puppeteer');
 const request = require('request');
 
 
-const mikeFlag = "CTF{self-xss?-that-isn't-a-problem-right...}"
+const mikeFlag = "CTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}"
 const chatUserUsername = "mike"
 
 const ctfDomain = "typeselfsub.web.ctfcompetition.com"

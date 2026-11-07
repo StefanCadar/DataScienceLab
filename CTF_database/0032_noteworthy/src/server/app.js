@@ -50,7 +50,7 @@ async function initApp() {
     }
     let note = await Note.findOne({ noteId: 1337 })
     if(!note) {
-        const FLAG = process.env.FLAG || 'DUCTF{test_flag}'
+        const FLAG = process.env.FLAG || 'DUCTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}'
         note = new Note({ owner: admin._id, noteId: 1337, contents: FLAG })
         await note.save()
         admin.notes.push(note)

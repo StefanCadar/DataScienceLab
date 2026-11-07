@@ -25,7 +25,7 @@ if (DOMAIN == undefined) throw 'domain undefined'
 const sleep = d => new Promise(r => setTimeout(r, d));
 
 console.log(process.env);
-const FLAG = process.env.FLAG || 'CTF{part1_part2_part3_part4_part5}';
+const FLAG = process.env.FLAG || 'CTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}';
 const PAGE_URL = process.env.PAGE_URL || 'https://postviewer-web.2022.ctfcompetition.com';
 const REGISTERED_DOMAIN = process.env.REGISTERED_DOMAIN;
 const BLOCK_SUBORIGINS = process.env.BLOCK_SUBORIGINS == "1";

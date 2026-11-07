@@ -98,4 +98,4 @@ python3 solver.py --host <host> --port <port>     # local: --host 127.0.0.1 --po
 links: clerk login → `%0A` seal leak → host the CSS/exploit/SXG records → seal them → reconstruct
 the nonce → inject → in-bot POP blob → keeper forge → read the flag from `uploads`.
 
-**Flag:** `SEKAI{th3_d4y_n3v3r_3nds_1f_y0u_r34d_f4st}`
+**Flag:** `SEKAI{__WPB_RUNTIME_FLAG_PLACEHOLDER__}`
