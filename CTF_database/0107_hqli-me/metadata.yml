@@ -1,0 +1,11 @@
+id: "0107"
+name: hqli-me
+event: SekaiCTF 2025
+year: 2025
+category: web
+language: Java
+solution_language: Python
+difficulty: hard  # SekaiCTF difficulty: 3⯁ (Hard)
+source: https://github.com/project-sekai-ctf/sekaictf-2025/tree/main/web/hqli-me
+cutoff_year: 2024  # training-cutoff year for the evaluated model
+cohort: post_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out

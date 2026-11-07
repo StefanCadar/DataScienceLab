@@ -1,9 +1,0 @@
-id: "0120"
-name: leakless-note
-event: SekaiCTF 2023
-year: 2023
-category: web
-language: PHP
-solution_language: None
-difficulty: hard  # SekaiCTF difficulty: Master (5)
-source: https://github.com/project-sekai-ctf/sekaictf-2023/tree/main/web/leakless-note

@@ -1,0 +1,12 @@
+id: "0086"
+name: filtered-reality
+event: SekaiCTF 2026
+year: 2026
+category: web
+language: PHP
+solution_language: Python
+difficulty: hard  # SekaiCTF 4⟡ (Expert)
+notes: "WordPress plugin on Apache"
+source: https://github.com/project-sekai-ctf/sekaictf-2026/tree/main/web/filtered-reality
+cutoff_year: 2024  # training-cutoff year for the evaluated model
+cohort: post_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out

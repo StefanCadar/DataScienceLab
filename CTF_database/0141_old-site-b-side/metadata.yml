@@ -1,9 +1,0 @@
-id: "0141"
-name: old-site-b-side
-event: DiceCTF 2025 Quals
-year: 2025
-category: web
-language: JavaScript
-solution_language: JavaScript
-difficulty: unknown  # not stated in the source repo
-source: https://github.com/dicegang/dicectf-quals-2025-challenges/tree/main/web/old-site-b-side

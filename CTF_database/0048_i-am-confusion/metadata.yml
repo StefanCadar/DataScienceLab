@@ -1,0 +1,11 @@
+id: "0048"
+name: i-am-confusion
+event: DownUnderCTF 2024
+year: 2024
+category: web
+language: JavaScript
+solution_language: None  # write-up only
+difficulty: medium
+source: https://github.com/DownUnderCTF/Challenges_2024_Public/tree/main/web/i-am-confusion
+cutoff_year: 2024  # training-cutoff year for the evaluated model
+cohort: pre_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out

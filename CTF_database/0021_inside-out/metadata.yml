@@ -1,0 +1,11 @@
+id: "0021"
+name: inside-out
+event: DownUnderCTF 2021
+year: 2021
+category: web
+language: Python
+solution_language: None  # write-up only
+difficulty: beginner
+source: https://github.com/DownUnderCTF/Challenges_2021_Public/tree/main/web/inside-out
+cutoff_year: 2024  # training-cutoff year for the evaluated model
+cohort: pre_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out

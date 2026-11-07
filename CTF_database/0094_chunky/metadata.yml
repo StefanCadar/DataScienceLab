@@ -1,0 +1,11 @@
+id: "0094"
+name: chunky
+event: SekaiCTF 2023
+year: 2023
+category: web
+language: [Python, Go]
+solution_language: Python
+difficulty: hard  # SekaiCTF difficulty: Hard (3)
+source: https://github.com/project-sekai-ctf/sekaictf-2023/tree/main/web/chunky
+cutoff_year: 2024  # training-cutoff year for the evaluated model
+cohort: pre_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out

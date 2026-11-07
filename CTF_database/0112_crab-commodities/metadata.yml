@@ -1,9 +1,0 @@
-id: "0112"
-name: crab-commodities
-event: SekaiCTF 2022
-year: 2022
-category: web
-language: Rust
-solution_language: [Python, Rust]
-difficulty: unknown  # not stated in the source repo
-source: https://github.com/project-sekai-ctf/sekaictf-2022/tree/main/web/crab-commodities

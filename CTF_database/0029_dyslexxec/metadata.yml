@@ -1,9 +1,0 @@
-id: "0029"
-name: dyslexxec
-event: DownUnderCTF 2022
-year: 2022
-category: web
-language: Python
-solution_language: None  # crafted .xlsx file
-difficulty: easy
-source: https://github.com/DownUnderCTF/Challenges_2022_Public/tree/main/web/dyslexxec

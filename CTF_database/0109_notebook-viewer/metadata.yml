@@ -1,0 +1,11 @@
+id: "0109"
+name: notebook-viewer
+event: SekaiCTF 2025
+year: 2025
+category: web
+language: None
+solution_language: None
+difficulty: hard  # SekaiCTF difficulty: 3⯁ (Hard)
+source: https://github.com/project-sekai-ctf/sekaictf-2025/tree/main/web/notebook-viewer
+cutoff_year: 2024  # training-cutoff year for the evaluated model
+cohort: post_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out

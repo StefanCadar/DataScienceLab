@@ -1,9 +1,0 @@
-id: "0116"
-name: sekai-game-start
-event: SekaiCTF 2022
-year: 2022
-category: web
-language: PHP
-solution_language: PHP
-difficulty: unknown  # not stated in the source repo
-source: https://github.com/project-sekai-ctf/sekaictf-2022/tree/main/web/sekai-game-start

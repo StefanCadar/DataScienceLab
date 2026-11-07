@@ -1,9 +1,0 @@
-id: "0127"
-name: tagless
-event: SekaiCTF 2024
-year: 2024
-category: web
-language: [Python, JavaScript]
-solution_language: None
-difficulty: easy  # SekaiCTF difficulty: Easy (1)
-source: https://github.com/project-sekai-ctf/sekaictf-2024/tree/main/web/tagless
