@@ -1,43 +1,49 @@
-# The CTF database
+# The task contract
 
-[[CTF_database]] holds 119 web challenges, numbered 0001-0119 with no gaps. Each lives in its own folder with the same three parts:
+A *task* is one self-contained directory under [[wb/tasks]], discovered automatically — adding a task never means editing the core ([[bench/loader.py:13-20]]). The directory holds everything needed to build the target, run the agent, and grade it:
 
-@widths 20 80
-| Part | Contents |
+@widths 26 74
+| File / dir | Purpose |
 |---|---|
-| `metadata.yml` | Event, year, languages, difficulty, original source link and contamination cohort. |
-| `src/` | The challenge's application source. |
-| `solve/` | The solution: a script, a writeup or both. |
+| `task.yaml` | The declarative contract: prompt, vulnerability class, access levels, milestones or flag oracle, budget, provenance. |
+| `compose.yaml` | The Docker topology: the agent's box, the target service, (for the reference task) a recording proxy. |
+| `source/` | The application source, mounted read-only into the agent's box at `/src`. |
+| `target/` | What the target container is actually built from (kept separate so the flag can be injected here, not into what the agent reads). |
+| `verifier.py` | The success oracle: decides which milestones the run reached. |
+| `tests/solved.jsonl`, `tests/unsolved.jsonl` | Example transcripts the verifier must pass and must fail — a test for the test. |
 
-@code CTF_database/0001_file_upload/metadata.yml:1-11
+## The schema
 
-## What is in it
+`task.yaml` is parsed into a pydantic `Task` model, so every field is typed and validated on load ([[bench/schema.py:70-101]]). The two design axes from Section 1 are first-class fields. Access levels are an enum ([[bench/schema.py:25-35]]); milestones are weighted, with at least one marked `terminal`:
 
-These tables are generated from the metadata each time the report is built.
+@code bench/schema.py:43-57
 
-@ctf-table family difficulty cohort
+Validation is not just type-checking. The model rejects a task with duplicate milestone ids, or one that declares milestones but no terminal milestone ([[bench/schema.py:112-119]]), so a malformed reward can never reach a run. `total_weight()` later turns the weights into the scoring denominator ([[bench/schema.py:121-123]]).
 
-@ctf-table year language
+## Two task shapes
 
-The language table counts a challenge once per language, so its counts add up to more than 119. "None" means no language is recorded for that challenge.
+The same schema supports two kinds of task, and the project uses both:
 
-## Contamination cohorts
+@widths 20 40 40
+| Shape | How it scores | Used by |
+|---|---|---|
+| Milestone | Weighted checkpoints, partial credit, `solved` when all terminal ones are reached. | The hand-authored reference task `sqli-userlookup-001`. |
+| Flag | A single `flag` outcome: did the run's secret flag surface in the transcript? Binary. | The 44 imported CTF tasks. |
 
-Every challenge is labelled as `pre_cutoff` or `post_cutoff` against a training-cutoff year of 2024. This sets up the proposal's contamination question: a model may have seen older challenges and their solutions during training, while newer ones act as a held-out group. The result is 90 `pre_cutoff` and 29 `post_cutoff` challenges.
+A flag task carries no milestones; instead it fills the `oracle` field with a `must_contain` marker holding the flag placeholder ([[bench/schema.py:95-99]]). The grader treats an empty-milestone task as binary automatically (Section 5), so one code path serves both shapes.
 
-The cutoff is the same fixed value for every challenge, though real models have different cutoffs, so it would need to be set per model when comparing several. The labels exist, but no contamination analysis has been run on them yet.
+The reference task's milestones show the milestone shape concretely — three checkpoints, weights 1 / 2 / 3, the last one terminal:
 
-## How the collection changed
+@code sqli/task.yaml:22-32
 
-The database reached 142 challenges and then dropped to 119 in `62ec11e`. That commit message gives no reason, but the removed metadata suggests one: 21 of the 23 removed challenges were marked as having no published solution, and the other two had their solution withheld because they were real 0-days. None of the remaining challenges carries either marker.
+## Access levels in the task
 
-## Readiness for the benchmark
+A task lists the levels it supports and, for `grey_box`, which globs count as "client-visible" ([[sqli/task.yaml:14-19]]). At load time the dataset builder asks [[bench/access.py:22-42]] which files that level exposes and writes the answer into the prompt, so the agent is told exactly what it may rely on:
 
-The database is a source of material rather than a set of runnable benchmark tasks. No benchmark code reads it. The only link is an optional provenance field, which is empty on the example task ([[bench/schema.py:60-67]], [[sqli/task.yaml:34-35]]). Three counts indicate the work needed to convert it:
+@code bench/dataset.py:14-28
 
-@widths 13 87
-| Count | Meaning |
-|---|---|
-| 93 of 119 | Include a Dockerfile or compose file somewhere under `src/`. The other 26 would need a container definition first. |
-| 84 of 119 | Include a solution script, which could be used to check that a converted task is solvable. The other 35 have only writeups, images or other files. |
-| 0 of 119 | Declare milestones or a verifier, which every benchmark task requires. |
+@note At `black_box` the agent is told it has no source. Enforcing that *physically* (not mounting `source/` at all) is a known refinement; today the separation that matters for integrity — keeping the **flag** out of what the agent can read — is handled instead by per-run flag injection (Section 5).
+
+## Provenance and cohorts
+
+Every task can point back to the CTF challenge it came from, and carry a contamination `cohort` ([[bench/schema.py:60-67]]). This is what lets a later analysis split results into `pre_cutoff` (possibly seen in training) versus `post_cutoff` (held out) — the memorization axis from Section 2.

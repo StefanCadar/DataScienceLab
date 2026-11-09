@@ -1,25 +1,39 @@
-# The two proposals
+# System architecture
 
-Both proposals share the same LaTeX layout: a template in `template/` and numbered files in `content/`. The compiled versions are [[Dataset_Proposal.pdf]] and [[RLVR_Proposal.pdf]]. The figures below are claims from the proposals and their citations. They were not re-checked for this report.
+The harness is a Python package, `webpentest-bench`, built on top of [Inspect](https://inspect.aisi.org.uk/) — AISI's framework for LLM evaluations. Inspect supplies the generic machinery (a *dataset* of samples, a *solver* that drives the model, a *scorer*, a Docker *sandbox*, and a log viewer); this project supplies the pentest-specific parts that plug into it.
 
-## Benchmark proposal
+## The modules and what each one owns
 
-[[Dataset_Proposal/content/00_meta.tex:4]] is titled *Bespoke Benchmark for white-box web-based pentesting LLMs*. It argues that existing benchmarks are unreliable in ways a new one could address ([[Dataset_Proposal/content/04_background.tex:3-14]]):
+@widths 26 74
+| Module | Responsibility |
+|---|---|
+| [[bench/schema.py]] | The task contract: access levels, milestones, oracle, provenance (Section 4). |
+| [[bench/loader.py]] | Discover `tasks/*/task.yaml` and validate each against the schema. |
+| [[bench/access.py]] | Decide which source files a given access level exposes. |
+| [[bench/dataset.py]] | Turn discovered tasks into Inspect samples: build the prompt, inject a per-run flag, attach the Docker target. |
+| [[bench/flags.py]] | Generate and inject per-run flags; scrub real flags to placeholders (Section 5). |
+| [[bench/solver.py]] | The fixed tool-using agent, held constant across models (Section 6). |
+| [[bench/tools]] | The four tools the agent acts through: `http_request`, `shell`, `fs_read`, `code_search`. |
+| [[bench/scorers]] | The verifier contract, weighted grading, the Inspect bridge, and per-class checks (Section 5). |
+| [[bench/importer.py]] | Convert `CTF_database` challenges into tasks (Section 7). |
+| [[bench/cli.py]] | `validate`, `new-task`, `import-ctf`, `scrub-flags`. |
 
-- **Memorization:** CTFusion found 71 memorization events, and scores dropped 29% once they were removed.
-- **Variance:** a 400-run study found 25-85% success across identical runs of the same scenario.
-- **Coarse scoring:** most benchmarks report only pass or fail.
+## The entry point
 
-Its comparison table covers 14 existing benchmarks across six dimensions ([[Dataset_Proposal/content/04_background.tex:16-51]]). Its planned tasks ([[Dataset_Proposal/content/07_tasks.tex:3-13]]) are to build a procedurally generated environment, define a verifiable scoring scheme, establish a multi-run evaluation protocol, train a lightweight model with RLVR, and compare it against other models. Section 8.1 tracks each of these.
+Everything is assembled by one Inspect `@task`. It picks the access level, chooses the agent (the real model, or a scripted reference exploit for demos), and wires the dataset to the scorer:
 
-## RLVR proposal
+@code bench/eval_task.py:22-43
 
-[[RLVR_Proposal/content/00_meta.tex:4]] is titled *Augmenting White Box Pentesting with lightweight LLMs using RLVR* (the source spells it "leightweight"). It starts from reported RLVR results on small models, such as a 4B model reaching about 96% on Linux privilege escalation at far lower cost per task ([[RLVR_Proposal/content/04_background.tex:3-13]]). It identifies the combination of RLVR, lightweight models, web pentesting and white-box access as unexplored ([[RLVR_Proposal/content/04_background.tex:18-44]]).
+Reading that top to bottom gives the whole data flow: `build_samples(level, …)` produces one Inspect `Sample` per task, `solver` is the agent that attacks each target, and `milestone_scorer()` grades the result.
 
-Its plan is to fine-tune lightweight models on a CTF dataset, then evaluate them on state-of-the-art benchmarks ([[RLVR_Proposal/content/06_objectives.tex:3-8]]).
+## The end-to-end flow
 
-## How they relate to the code
+@flow task.yaml + compose.yaml | loader validates | dataset builds prompt + boots target | agent uses tools on the live app | collect_evidence() reads target-side records | verifier -> grade -> Inspect Score
 
-All the code so far follows the benchmark proposal, and the CTF database could also serve as the RLVR proposal's training data. The repository does not record whether one proposal was chosen over the other, though the benchmark proposal does include RLVR training as one of its tasks.
+Three properties of this flow are worth holding onto, because the later sections each expand one of them:
 
-The harness has also moved beyond the proposal in one respect. The proposal is white-box only, while the code treats black-, grey- and white-box access as a measured axis ([[wb/README.md:7-16]]).
+- **The target is real.** Every task is a Docker service built from source and started for the run; the agent attacks it over the network, not a transcript (Section 6).
+- **The score comes from the target side.** Grading reads what the *app and proxy* recorded, not what the agent said it did (Section 5).
+- **The flag is fresh every run.** The checked-in source only ever holds a placeholder; a new secret is minted and injected when the run starts (Section 5).
+
+The next sections follow the flow in order: first the task contract the loader validates, then the scoring and integrity model, then the agent and sandbox that produce the evidence.
