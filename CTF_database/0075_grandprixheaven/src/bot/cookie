@@ -1,0 +1,9 @@
+{
+  "name": "flag",
+  "value": "CTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}",
+  "domain": "DOMAIN_SET_IN_DOCKERFILE",
+  "url": "http://DOMAIN_SET_IN_DOCKERFILE/",
+  "path": "/",
+  "httpOnly": false,
+  "secure": true
+}

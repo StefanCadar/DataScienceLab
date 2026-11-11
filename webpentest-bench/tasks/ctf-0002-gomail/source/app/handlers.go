@@ -44,7 +44,7 @@ Here is your new flag for your challenge, please stop leaking it...
 Flag: %s
 
 From DUCTF Admin
-`, GetEnvWithDefault("FLAG", "FAKE{get_the_flag_from_the_instance}")),
+`, GetEnvWithDefault("FLAG", "DUCTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}")),
 		},
 	},
 	guestEmail: {

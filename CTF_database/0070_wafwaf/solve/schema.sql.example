@@ -1,4 +1,0 @@
--- The real challenge ships a schema.sql (not public) whose id=1 row's
--- secret_password column holds the flag. For local testing use e.g.:
-INSERT INTO users VALUES (1,'australia',25000000,'CTF{sql1_un10n_w4f_byp4ss}');
-INSERT INTO users VALUES (2,'carrots',500,'nope');

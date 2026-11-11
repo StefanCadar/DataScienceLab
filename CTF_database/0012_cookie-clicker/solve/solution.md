@@ -90,7 +90,7 @@ So the two collections here are `cookies` and `users`. So let's see what data we
 This script will login to firebase with our created credentials, and then query the `cookies` collection for all the documents. Hosting this using a simple `python -m http.server 8080` and accessing the page we get the output
 
 ```
-notaflag => {flag: "DUCTF{ok_it_is_a_flag_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA}"}
+notaflag => {flag: "DUCTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}"}
 ```
 
 Note, we could also query the users collection but we would find that we can only get data from our own user.

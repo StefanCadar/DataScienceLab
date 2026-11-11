@@ -127,7 +127,7 @@ def save_feedback():
 @login_required
 def get_flag():
     if flag == "true":
-        return "DUCTF{_cl455_p0lluti0n_ftw_}"
+        return "DUCTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}"
     else:
         return "Nope"
 

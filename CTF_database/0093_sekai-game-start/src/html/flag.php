@@ -1,0 +1,3 @@
+<?php 
+putenv('FLAG=SEKAI{__WPB_RUNTIME_FLAG_PLACEHOLDER__}');
+?>

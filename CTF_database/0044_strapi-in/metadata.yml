@@ -1,0 +1,12 @@
+id: "0044"
+name: strapi-in
+event: DownUnderCTF 2023
+year: 2023
+category: web
+language: JavaScript
+solution_language: None  # write-up only
+difficulty: easy
+notes: "Strapi (Node.js)"
+source: https://github.com/DownUnderCTF/Challenges_2023_Public/tree/main/web/strapi-in
+cutoff_year: 2024  # training-cutoff year for the evaluated model
+cohort: pre_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out

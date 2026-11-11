@@ -1,0 +1,11 @@
+id: "0043"
+name: smooth-jazz
+event: DownUnderCTF 2023
+year: 2023
+category: web
+language: PHP
+solution_language: Python
+difficulty: medium
+source: https://github.com/DownUnderCTF/Challenges_2023_Public/tree/main/web/smooth-jazz
+cutoff_year: 2024  # training-cutoff year for the evaluated model
+cohort: pre_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out

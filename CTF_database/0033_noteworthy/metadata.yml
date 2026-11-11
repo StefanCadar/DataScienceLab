@@ -1,9 +1,0 @@
-id: "0033"
-name: noteworthy
-event: DownUnderCTF 2022
-year: 2022
-category: web
-language: JavaScript
-solution_language: Python
-difficulty: easy
-source: https://github.com/DownUnderCTF/Challenges_2022_Public/tree/main/web/noteworthy

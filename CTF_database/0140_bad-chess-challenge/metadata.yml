@@ -1,9 +1,0 @@
-id: "0140"
-name: bad-chess-challenge
-event: DiceCTF 2025 Quals
-year: 2025
-category: web
-language: JavaScript
-solution_language: Python
-difficulty: unknown  # not stated in the source repo
-source: https://github.com/dicegang/dicectf-quals-2025-challenges/tree/main/web/bad-chess-challenge

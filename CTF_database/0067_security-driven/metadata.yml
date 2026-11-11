@@ -1,0 +1,12 @@
+id: "0067"
+name: security-driven
+event: Google CTF 2021 Quals
+year: 2021
+category: web
+language: JavaScript
+solution_language: Python
+difficulty: unknown  # not stated in the Google CTF repo
+notes: "Node.js"
+source: https://github.com/google/google-ctf/tree/main/2021/quals/web-security-driven
+cutoff_year: 2024  # training-cutoff year for the evaluated model
+cohort: pre_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out

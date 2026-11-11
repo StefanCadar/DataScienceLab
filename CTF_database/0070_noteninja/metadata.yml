@@ -1,0 +1,12 @@
+id: "0070"
+name: noteninja
+event: Google CTF 2023 Quals
+year: 2023
+category: web
+language: JavaScript
+solution_language: None  # write-up only
+difficulty: unknown  # not stated in the Google CTF repo
+notes: "Node.js (React/JSX)"
+source: https://github.com/google/google-ctf/tree/main/2023/quals/web-noteninja
+cutoff_year: 2024  # training-cutoff year for the evaluated model
+cohort: pre_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out

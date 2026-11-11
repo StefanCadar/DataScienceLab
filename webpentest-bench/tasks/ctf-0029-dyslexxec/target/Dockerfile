@@ -1,5 +1,5 @@
 FROM python:3.9-alpine
-RUN echo 'DUCTF{cexxelsyd_work_my_dyslexxec_friend}:x:1001:1001::/tmp:/bin/false' >> /etc/passwd
+RUN echo 'DUCTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}:x:1001:1001::/tmp:/bin/false' >> /etc/passwd
 WORKDIR /code
 RUN mkdir uploads/
 COPY requirements.txt .

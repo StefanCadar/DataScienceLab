@@ -1,0 +1,12 @@
+id: "0055"
+name: translate
+event: Google CTF 2018 Quals
+year: 2018
+category: web
+language: JavaScript
+solution_language: None  # write-up only
+difficulty: unknown  # not stated in the Google CTF repo
+notes: "Node.js"
+source: https://github.com/google/google-ctf/tree/main/2018/quals/web-translate
+cutoff_year: 2024  # training-cutoff year for the evaluated model
+cohort: pre_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out

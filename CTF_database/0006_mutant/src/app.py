@@ -15,7 +15,7 @@ def bot_login():
         return "Invalid token! This url is so the bot can login, it's not part of the challenge"
 
     resp = make_response("bot logged in")
-    resp.set_cookie('flag', 'DUCTF{if_y0u_d1dnt_us3_mutation_x5S_th3n_it_w45_un1nt3nded_435743723}')
+    resp.set_cookie('flag', 'DUCTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}')
     return resp
 
 @app.route("/report", methods=["POST"])

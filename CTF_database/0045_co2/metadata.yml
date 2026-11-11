@@ -1,0 +1,11 @@
+id: "0045"
+name: co2
+event: DownUnderCTF 2024
+year: 2024
+category: web
+language: Python
+solution_language: None  # write-up only
+difficulty: easy
+source: https://github.com/DownUnderCTF/Challenges_2024_Public/tree/main/web/co2
+cutoff_year: 2024  # training-cutoff year for the evaluated model
+cohort: pre_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out

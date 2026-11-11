@@ -52,7 +52,7 @@ def grades():
 @api.route('/grades_flag', methods=('GET',))
 @requires_teacher
 def flag():
-    return render_template('flag.html', flag="DUCTF{Y0u_Kn0W_M4Ss_A5s1GnM3Nt_c890ne89c3}", is_auth=True, is_teacher_role=True)
+    return render_template('flag.html', flag="DUCTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}", is_auth=True, is_teacher_role=True)
 
 @api.route('/logout')
 def logout():

@@ -1,0 +1,12 @@
+id: "0064"
+name: typeselfsub
+event: Google CTF 2020 Quals
+year: 2020
+category: web
+language: JavaScript
+solution_language: None  # raw payloads in exploit.txt
+difficulty: unknown  # not stated in the Google CTF repo
+notes: "Node.js + MySQL; includes web-typeselfsub-support as src/support"
+source: https://github.com/google/google-ctf/tree/main/2020/quals/web-typeselfsub
+cutoff_year: 2024  # training-cutoff year for the evaluated model
+cohort: pre_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out

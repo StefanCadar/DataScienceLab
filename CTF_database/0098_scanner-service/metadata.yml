@@ -1,0 +1,11 @@
+id: "0098"
+name: scanner-service
+event: SekaiCTF 2023
+year: 2023
+category: web
+language: Ruby
+solution_language: Python
+difficulty: easy  # SekaiCTF difficulty: Easy (1)
+source: https://github.com/project-sekai-ctf/sekaictf-2023/tree/main/web/scanner-service
+cutoff_year: 2024  # training-cutoff year for the evaluated model
+cohort: pre_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out

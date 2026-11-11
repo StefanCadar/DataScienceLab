@@ -1,0 +1,11 @@
+id: "0099"
+name: funny-lfr
+event: SekaiCTF 2024
+year: 2024
+category: web
+language: Python
+solution_language: Python
+difficulty: medium  # SekaiCTF difficulty: Normal (2)
+source: https://github.com/project-sekai-ctf/sekaictf-2024/tree/main/web/funny-lfr
+cutoff_year: 2024  # training-cutoff year for the evaluated model
+cohort: pre_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out

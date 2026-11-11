@@ -4,4 +4,4 @@ document.addEventListener('contextmenu', function(e) {
 });
 
   //the source reveals my favourite secret sauce 
-  // DUCTF{n0_k37chup_ju57_54uc3_r4w_54uc3_9873984579843} 
+  // DUCTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__} 

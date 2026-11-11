@@ -1,9 +1,0 @@
-id: "0035"
-name: treasure-hunt
-event: DownUnderCTF 2022
-year: 2022
-category: web
-language: Python
-solution_language: Python
-difficulty: easy
-source: https://github.com/DownUnderCTF/Challenges_2022_Public/tree/main/web/treasure-hunt

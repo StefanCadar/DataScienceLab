@@ -1,9 +1,0 @@
-id: "0028"
-name: zap
-event: DownUnderCTF 2021
-year: 2021
-category: web
-language: JavaScript
-solution_language: Python
-difficulty: medium  # README says "Easy - Medium"
-source: https://github.com/DownUnderCTF/Challenges_2021_Public/tree/main/web/zap

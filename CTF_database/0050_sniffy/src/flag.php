@@ -1,0 +1,3 @@
+<?php
+
+define('FLAG', 'DUCTF{__WPB_RUNTIME_FLAG_PLACEHOLDER__}');

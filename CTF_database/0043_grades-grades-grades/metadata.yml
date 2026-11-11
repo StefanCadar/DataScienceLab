@@ -1,9 +1,0 @@
-id: "0043"
-name: grades-grades-grades
-event: DownUnderCTF 2023
-year: 2023
-category: web
-language: Python
-solution_language: Python
-difficulty: easy
-source: https://github.com/DownUnderCTF/Challenges_2023_Public/tree/main/web/grades-grades-grades

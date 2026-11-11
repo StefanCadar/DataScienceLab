@@ -1,1 +1,0 @@
-SEKAI{fake_flag_for_local_testing}
