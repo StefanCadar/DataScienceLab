@@ -10,3 +10,4 @@ notes: "Includes web-empty-ls-admin and web-empty-ls-xss-bot as src/admin and sr
 source: https://github.com/google/google-ctf/tree/main/2021/quals/web-empty-ls
 cutoff_year: 2024  # training-cutoff year for the evaluated model
 cohort: pre_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out
+added_to_benchmark: false  # whether this challenge is in webpentest-bench/tasks

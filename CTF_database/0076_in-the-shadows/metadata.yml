@@ -10,3 +10,4 @@ notes: "Includes web-in-the-shadows-bot as src/bot"
 source: https://github.com/google/google-ctf/tree/main/2024/quals/web-in-the-shadows
 cutoff_year: 2024  # training-cutoff year for the evaluated model
 cohort: pre_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out
+added_to_benchmark: false  # whether this challenge is in webpentest-bench/tasks

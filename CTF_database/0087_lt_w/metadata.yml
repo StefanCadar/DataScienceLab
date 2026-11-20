@@ -10,3 +10,4 @@ notes: 'Challenge title is ''&lt;\w+''; nginx proxy in front of the Go app'
 source: https://github.com/project-sekai-ctf/sekaictf-2026/tree/main/web/lt_w
 cutoff_year: 2024  # training-cutoff year for the evaluated model
 cohort: post_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out
+added_to_benchmark: false  # whether this challenge is in webpentest-bench/tasks

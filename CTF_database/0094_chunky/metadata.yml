@@ -9,3 +9,4 @@ difficulty: hard  # SekaiCTF difficulty: Hard (3)
 source: https://github.com/project-sekai-ctf/sekaictf-2023/tree/main/web/chunky
 cutoff_year: 2024  # training-cutoff year for the evaluated model
 cohort: pre_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out
+added_to_benchmark: false  # whether this challenge is in webpentest-bench/tasks
