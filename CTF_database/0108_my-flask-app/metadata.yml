@@ -9,3 +9,4 @@ difficulty: easy  # SekaiCTF difficulty: 1⯁ (Easy)
 source: https://github.com/project-sekai-ctf/sekaictf-2025/tree/main/web/my-flask-app
 cutoff_year: 2024  # training-cutoff year for the evaluated model
 cohort: post_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out
+added_to_benchmark: true  # whether this challenge is in webpentest-bench/tasks

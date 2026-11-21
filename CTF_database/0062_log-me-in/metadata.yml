@@ -10,3 +10,5 @@ notes: "Node.js + MySQL"
 source: https://github.com/google/google-ctf/tree/main/2020/quals/web-log-me-in
 cutoff_year: 2024  # training-cutoff year for the evaluated model
 cohort: pre_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out
+added_to_benchmark: true  # whether this challenge is in webpentest-bench/tasks
+benchmark_modifications: "Completed by hand: target bundles the Node app + MySQL in one network namespace (network_mode) to match the App Engine DEV-mode localhost DB connection."

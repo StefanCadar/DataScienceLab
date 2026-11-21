@@ -10,3 +10,4 @@ notes: "Node.js/Express app defined inline in the Dockerfile"
 source: https://github.com/DownUnderCTF/Challenges_2025_Public/tree/main/web/more_request_handling
 cutoff_year: 2024  # training-cutoff year for the evaluated model
 cohort: post_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out
+added_to_benchmark: true  # whether this challenge is in webpentest-bench/tasks

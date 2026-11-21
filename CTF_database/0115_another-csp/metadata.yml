@@ -9,3 +9,4 @@ difficulty: unknown  # not stated in the source repo
 source: https://github.com/dicegang/dicectf-quals-2024-challenges/tree/main/web/another-csp
 cutoff_year: 2024  # training-cutoff year for the evaluated model
 cohort: pre_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out
+added_to_benchmark: false  # whether this challenge is in webpentest-bench/tasks

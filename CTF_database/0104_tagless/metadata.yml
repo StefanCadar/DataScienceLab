@@ -9,3 +9,4 @@ difficulty: easy  # SekaiCTF difficulty: Easy (1)
 source: https://github.com/project-sekai-ctf/sekaictf-2024/tree/main/web/tagless
 cutoff_year: 2024  # training-cutoff year for the evaluated model
 cohort: pre_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out
+added_to_benchmark: false  # whether this challenge is in webpentest-bench/tasks

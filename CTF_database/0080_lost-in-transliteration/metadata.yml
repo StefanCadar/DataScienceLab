@@ -10,3 +10,4 @@ notes: "ASP.NET (.NET 8); Node.js bot"
 source: https://github.com/google/google-ctf/tree/main/2025/quals/web-lost-in-transliteration
 cutoff_year: 2024  # training-cutoff year for the evaluated model
 cohort: post_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out
+added_to_benchmark: false  # whether this challenge is in webpentest-bench/tasks

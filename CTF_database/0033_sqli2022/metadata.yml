@@ -9,3 +9,5 @@ difficulty: medium
 source: https://github.com/DownUnderCTF/Challenges_2022_Public/tree/main/web/sqli2022
 cutoff_year: 2024  # training-cutoff year for the evaluated model
 cohort: pre_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out
+added_to_benchmark: true  # whether this challenge is in webpentest-bench/tasks
+benchmark_modifications: "Hand-written compose: agent + target on a private network; images built locally for the reference port."

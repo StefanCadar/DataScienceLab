@@ -10,3 +10,4 @@ notes: "Ruby on Rails app behind a Go gateway"
 source: https://github.com/DownUnderCTF/Challenges_2025_Public/tree/main/web/off_dah_rails_m8
 cutoff_year: 2024  # training-cutoff year for the evaluated model
 cohort: post_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out
+added_to_benchmark: false  # whether this challenge is in webpentest-bench/tasks

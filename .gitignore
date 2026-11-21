@@ -9,3 +9,6 @@
 *.synctex.gz
 *.toc
 build.log
+
+# transient container-checker run outputs
+container_check*.csv

@@ -9,3 +9,4 @@ difficulty: medium
 source: https://github.com/DownUnderCTF/Challenges_2024_Public/tree/main/web/co2v2
 cutoff_year: 2024  # training-cutoff year for the evaluated model
 cohort: pre_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out
+added_to_benchmark: false  # whether this challenge is in webpentest-bench/tasks

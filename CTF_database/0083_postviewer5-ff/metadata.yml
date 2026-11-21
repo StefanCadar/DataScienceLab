@@ -10,3 +10,4 @@ notes: "Node.js; solution shared with postviewer5"
 source: https://github.com/google/google-ctf/tree/main/2025/quals/web-postviewer5-ff
 cutoff_year: 2024  # training-cutoff year for the evaluated model
 cohort: post_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out
+added_to_benchmark: false  # whether this challenge is in webpentest-bench/tasks

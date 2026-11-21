@@ -9,3 +9,5 @@ difficulty: unknown  # not stated in the source repo
 source: https://github.com/dicegang/dicectf-quals-2024-challenges/tree/main/web/gpwaf
 cutoff_year: 2024  # training-cutoff year for the evaluated model
 cohort: pre_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out
+added_to_benchmark: true  # whether this challenge is in webpentest-bench/tasks
+benchmark_modifications: "Completed by hand: added a `waf` stand-in service for the unpublished token API; app waits on the WAF for its public key; optional LLM-judge env vars."

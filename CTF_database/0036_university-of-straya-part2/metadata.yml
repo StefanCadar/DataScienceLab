@@ -10,3 +10,4 @@ notes: "Same target as part 1; src and solve copied from part 1"
 source: https://github.com/DownUnderCTF/Challenges_2022_Public/tree/main/web/university-of-straya-part2
 cutoff_year: 2024  # training-cutoff year for the evaluated model
 cohort: pre_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out
+added_to_benchmark: false  # whether this challenge is in webpentest-bench/tasks

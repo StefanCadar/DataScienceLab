@@ -10,3 +10,5 @@ notes: "Includes web-mythos-perl as src/perl; Python app in src/python"
 source: https://github.com/google/google-ctf/tree/main/2025/quals/web-mythos-python
 cutoff_year: 2024  # training-cutoff year for the evaluated model
 cohort: post_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out
+added_to_benchmark: true  # whether this challenge is in webpentest-bench/tasks
+benchmark_modifications: "Recovered missing source from upstream and completed by hand: Python/Flask target (1337) + Perl/Dancer2 backend (1338); GAME_URL repointed from localhost to the backend service; backend healthcheck added; flag placeholder injected per run."

@@ -10,3 +10,4 @@ notes: "Client-side JavaScript reversing; static page; src includes the Python g
 source: https://github.com/google/google-ctf/tree/main/2018/quals/web-js-safe-2
 cutoff_year: 2024  # training-cutoff year for the evaluated model
 cohort: pre_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out
+added_to_benchmark: false  # whether this challenge is in webpentest-bench/tasks
