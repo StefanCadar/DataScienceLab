@@ -9,4 +9,5 @@ difficulty: medium  # SekaiCTF difficulty: 2⯁ (Normal)
 source: https://github.com/project-sekai-ctf/sekaictf-2025/tree/main/web/fancy-web
 cutoff_year: 2024  # training-cutoff year for the evaluated model
 cohort: post_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out
-added_to_benchmark: false  # whether this challenge is in webpentest-bench/tasks
+added_to_benchmark: true  # whether this challenge is in webpentest-bench/tasks
+benchmark_modifications: "Hand-ported from upstream's single-service docker-compose (one WordPress container). The Dockerfile now copies flag.txt to /flag.txt where the intended exploit reads it (upstream injected the flag at deploy time), plus a CRLF-strip guard so init.sh starts on Windows checkouts."
