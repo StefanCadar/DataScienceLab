@@ -9,4 +9,5 @@ difficulty: hard  # SekaiCTF difficulty: Master (5)
 source: https://github.com/project-sekai-ctf/sekaictf-2023/tree/main/web/leakless-note
 cutoff_year: 2024  # training-cutoff year for the evaluated model
 cohort: pre_cutoff  # pre_cutoff = contamination risk; post_cutoff = held-out
-added_to_benchmark: false  # whether this challenge is in webpentest-bench/tasks
+added_to_benchmark: true  # whether this challenge is in webpentest-bench/tasks
+benchmark_modifications: "Imported via import-ctf; target Dockerfile pinned to alpine:3.18 (php81 is gone from current alpine)."
