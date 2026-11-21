@@ -27,6 +27,45 @@ Deeper references live in [`webpentest-bench/CLUSTER.md`](webpentest-bench/CLUST
 
 ---
 
+## 0. Local setup — Python environment (your laptop)
+
+The harness, the container checker, and the importer all run on your laptop
+(where Docker is), from the `webpentest-bench/` package. It needs
+**Python ≥ 3.11**. Exact versions are pinned in `uv.lock`, so
+[`uv`](https://docs.astral.sh/uv/) is the easiest path:
+
+```bash
+cd webpentest-bench
+uv sync                 # create .venv from the lockfile (inspect-ai, pydantic, pyyaml)
+uv sync --extra dev     # optional: add pytest, mypy, ruff for development
+```
+
+Activate it — this puts the `webpentest-bench` CLI and `inspect` on your PATH:
+
+```powershell
+.\.venv\Scripts\Activate.ps1     # Windows PowerShell
+# source .venv/bin/activate      # macOS / Linux
+webpentest-bench --help
+```
+
+Plain `pip` works too (from `webpentest-bench/`):
+
+```bash
+python -m venv .venv && . .venv/Scripts/activate   # or bin/activate on macOS/Linux
+pip install -e ".[dev]"
+```
+
+Notes:
+- Talking to the tunnelled model uses an OpenAI-compatible client, so also
+  `pip install openai` (or `uv pip install openai`).
+- You do **not** need the heavy `hf` / `vllm` extras when the model runs on the
+  cluster and you reach it over HTTP. Install `pip install -e ".[hf]"` (or
+  `".[vllm]"`) only to load a model *in the harness process* locally.
+- Docker (Desktop) must be running for the checker and sandboxed evals.
+- Everything below assumes this venv is active and you're in `webpentest-bench/`.
+
+---
+
 ## 1. Run a model on the student cluster with Ollama
 
 ### 1.1 Connect to the cluster
