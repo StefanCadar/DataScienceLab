@@ -99,14 +99,8 @@ echo 'export PATH="$HOME/ollama/bin:$PATH"' >> ~/.bashrc && export PATH="$HOME/o
 ollama --version
 ```
 
-Serve it on an **open** port, and keep the (large) weights off your home quota
-by pointing `OLLAMA_MODELS` at scratch:
-
-```bash
-export OLLAMA_HOST=0.0.0.0:8800
-export OLLAMA_MODELS=$SCRATCH/ollama-models     # scratch has internet + space
-ollama serve &                                   # leave running on the GPU node
-```
+The server itself is started by `start_ollama.sh` on the GPU node — it is copied
+over with the other scripts in the next step.
 
 ### 1.3 Copy the model scripts to the cluster
 
@@ -122,6 +116,17 @@ scp -r webpentest-bench/ollama <nethz>@student-cluster.inf.ethz.ch:~/ollama-benc
 - `models.list` — the curated model set (name, Ollama source, `num_ctx`, `temp`).
   Only **tool-calling-capable** models are listed, because the harness uses
   native tool calls.
+- `start_ollama.sh` — start the Ollama server on the GPU node: serves on the
+  open port `0.0.0.0:8800`, stores weights under `~/ollama/models`, applies
+  memory-friendly tuning (16k context, flash attention, `q8_0` KV cache,
+  `keep_alive=-1`), writes `~/ollama/server.log`, then prints the version and
+  installed models.
+
+Start the server on the node (leave it running), then pull/run models against it:
+
+```bash
+cd ~/ollama-bench && ./start_ollama.sh
+```
 
 ### 1.4 Pull / remove / run a model
 
