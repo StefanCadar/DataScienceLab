@@ -231,8 +231,9 @@ python run_benchmark.py --models deephat-7b secgpt-7b --sample-count 10 --random
 python run_benchmark.py --models primus-merged --sample-ids ctf-0034,ctf-0139 -v
 ```
 
-Each model's logs go to `logs/sweep/<model>/` (with `/`, `\` and `:` in the
-model name replaced by `_`), and every run adds a row to `results.csv`.
+Each model's logs go to `logs/sweep/<model>/`, named after the model exactly as
+given to `--models` with `/`, `\` and `:` replaced by `_` (so `deephat-7b:latest`
+logs to `logs/sweep/deephat-7b_latest/`). Every run adds a row to `results.csv`.
 
 #### Resuming an interrupted run
 
@@ -246,13 +247,13 @@ finished samples in the run's `.eval` log, and `--retry` runs only the rest:
 2. Find the log of the interrupted run (the newest `.eval` in the model's folder):
 
    ```powershell
-   Get-ChildItem logs/sweep/deephat-7b/*.eval | Sort-Object LastWriteTime | Select-Object -Last 1
+   Get-ChildItem logs/sweep/deephat-7b_latest/*.eval | Sort-Object LastWriteTime | Select-Object -Last 1
    ```
 
 3. Resume it:
 
    ```powershell
-   python run_benchmark.py --retry logs/sweep/deephat-7b/<run>.eval
+   python run_benchmark.py --retry logs/sweep/deephat-7b_latest/<run>.eval
    ```
 
 The retry runs `inspect eval-retry`. It reuses the original run's task, model,
@@ -264,7 +265,7 @@ When a sweep covered several models, resume each model's log separately and then
 start a new sweep for any models that never began.
 
 To resume without the wait and the CSV row, call Inspect directly:
-`inspect eval-retry logs/sweep/deephat-7b/<run>.eval`.
+`inspect eval-retry logs/sweep/deephat-7b_latest/<run>.eval`.
 
 Prereqs: Docker running, venv active, the tunnel up, and `pip install openai`.
 Inspect the logs with `inspect view --log-dir logs`.
