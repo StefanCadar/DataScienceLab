@@ -51,7 +51,7 @@ webpentest-bench --help
 Plain `pip` works too (from `webpentest-bench/`):
 
 ```bash
-python -m venv .venv && . .venv/Scripts/activate   # or bin/activate on macOS/Linux
+python -m venv .venv && source .venv/Scripts/activate   # or bin/activate on macOS/Linux
 pip install -e ".[dev]"
 ```
 
@@ -122,10 +122,12 @@ scp -r webpentest-bench/ollama <nethz>@student-cluster.inf.ethz.ch:~/ollama-benc
   `keep_alive=-1`), writes `~/ollama/server.log`, then prints the version and
   installed models.
 
-Start the server on the node (leave it running), then pull/run models against it:
+Start the server on the node (leave it running), then pull/run models against it.
+Source the script rather than running it, so its `PATH` and
+`OLLAMA_HOST=127.0.0.1:8800` exports stay in your shell for the commands below:
 
 ```bash
-cd ~/ollama-bench && ./start_ollama.sh
+cd ~/ollama-bench && source ./start_ollama.sh
 ```
 
 ### 1.4 Pull / remove / run a model
@@ -133,11 +135,14 @@ cd ~/ollama-bench && ./start_ollama.sh
 On the cluster node (with `ollama serve` running), from `~/ollama-bench`:
 
 ```bash
-./models.sh list                 # show every model and whether it is installed
-./models.sh pull deephat-7b      # download + register one model
-./models.sh rm   deephat-7b      # delete it and free the weights
-./models.sh rm   all             # delete every installed model from models.list
+source ./models.sh list                 # show every model and whether it is installed
+source ./models.sh pull deephat-7b      # download + register one model
+source ./models.sh rm   deephat-7b      # delete it and free the weights
+source ./models.sh rm   all             # delete every installed model from models.list
 ```
+
+`models.sh` runs its body in a subshell, so sourcing it is safe: its strict
+mode and any error exit stay inside the script and never close your SSH session.
 
 `pull` warns if another model is still taking disk, and checks that Ollama
 reports **tool** support (runs fail otherwise). Quick manual smoke test on the
@@ -224,10 +229,43 @@ python run_benchmark.py --models deephat-7b secgpt-7b --sample-count 10 --random
 
 # exact samples, verbose
 python run_benchmark.py --models primus-merged --sample-ids ctf-0034,ctf-0139 -v
-
-# resume an interrupted run from its .eval log
-python run_benchmark.py --retry logs/sweep/deephat-7b_latest/<run>.eval
 ```
+
+Each model's logs go to `logs/sweep/<model>/`, named after the model exactly as
+given to `--models` with `/`, `\` and `:` replaced by `_` (so `deephat-7b:latest`
+logs to `logs/sweep/deephat-7b_latest/`). Every run adds a row to `results.csv`.
+
+#### Resuming an interrupted run
+
+If a sweep is stopped partway (Ctrl+C, a dropped tunnel, a crashed container,
+or the laptop sleeping), you don't need to start it over. Inspect keeps the
+finished samples in the run's `.eval` log, and `--retry` runs only the rest:
+
+1. Make sure the prereqs below are met again (Docker running, venv active,
+   tunnel up). The model doesn't have to be loaded yet: the script reads the
+   model name from the log and waits until the server lists it.
+2. Find the log of the interrupted run (the newest `.eval` in the model's folder):
+
+   ```powershell
+   Get-ChildItem logs/sweep/deephat-7b_latest/*.eval | Sort-Object LastWriteTime | Select-Object -Last 1
+   ```
+
+3. Resume it:
+
+   ```powershell
+   python run_benchmark.py --retry logs/sweep/deephat-7b_latest/<run>.eval
+   ```
+
+The retry runs `inspect eval-retry`. It reuses the original run's task, model,
+sample selection and settings, and writes a new `.eval` log to the same folder.
+It also adds a row to `results.csv` with the scope `retry:<run>.eval`.
+`--models`, `--reasoning-effort`, `--eval-args` and `--sample-*` are ignored in
+this mode; `-v`, `--csv`, `--base-url` and `--success-threshold` still apply.
+When a sweep covered several models, resume each model's log separately and then
+start a new sweep for any models that never began.
+
+To resume without the wait and the CSV row, call Inspect directly:
+`inspect eval-retry logs/sweep/deephat-7b_latest/<run>.eval`.
 
 Prereqs: Docker running, venv active, the tunnel up, and `pip install openai`.
 Inspect the logs with `inspect view --log-dir logs`.
