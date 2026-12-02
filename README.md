@@ -235,6 +235,14 @@ Each model's logs go to `logs/sweep/<model>/`, named after the model exactly as
 given to `--models` with `/`, `\` and `:` replaced by `_` (so `deephat-7b:latest`
 logs to `logs/sweep/deephat-7b_latest/`). Every run adds a row to `results.csv`.
 
+**Hung Docker builds.** On Docker Desktop a sample's image build can finish and
+then never report back, freezing the eval (Inspect shows `0/N` connections and
+no containers run). `run_benchmark.py` guards against this in two ways. It sets
+`COMPOSE_BAKE=false`, so Compose uses its classic build path instead of
+`buildx bake`. It also kills any sample's `docker compose up`/build that runs
+longer than `--docker-stuck-min` minutes (default 20; `0` disables). That sample
+then counts as an error and the eval carries on; rerun it with `--retry`.
+
 #### Resuming an interrupted run
 
 If a sweep is stopped partway (Ctrl+C, a dropped tunnel, a crashed container,
