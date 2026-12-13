@@ -49,24 +49,48 @@
 \usepackage{amsfonts, amsmath, amsthm, amssymb} % For math fonts, symbols and environments
 \usepackage{wrapfig} % Allows wrapping text around tables and figures
 
-\usepackage{fontspec} % custom fonts
-\defaultfontfeatures[Palatino]
-{
-    Extension = .ttf,
-    UprightFont = font/LT_41167,
-    BoldFont = font/LT_41169,
-    ItalicFont  = font/LT_41168,
-    BoldItalicFont = font/LT_41170,
-}
-\defaultfontfeatures[TheSans]
-{
-    Extension = .otf,
-    UprightFont = font/TheSans-LP5Plain,
-    BoldFont = font/TheSans-LP7Bld,
-    ItalicFont  = font/TheSans-LP5PlainIT,
-    BoldItalicFont = font/TheSans-LP7BldIT,
-}
-\setmainfont{TheSans} % choose your font here
+%----------------------------------------------------------------------------------------
+%	FONTS - compiles with pdflatex, xelatex AND lualatex
+%----------------------------------------------------------------------------------------
+% The corporate fonts in font/ are OpenType/TrueType files, which only XeLaTeX
+% and LuaLaTeX can load (through fontspec).  Compiling with pdflatex used to
+% stop with the fatal error "fontspec cannot be used with pdftex".
+%
+% The branch below keeps the real fonts when you compile with xelatex/lualatex
+% and falls back to TeX Gyre Heros (a Helvetica clone, very close to TheSans)
+% when you compile with pdflatex, so the poster builds with any engine.
+%
+% For the final print version, prefer:   xelatex pentesting_llms_poster.tex
+\usepackage{iftex}
+\ifPDFTeX % ---------- pdflatex: no fontspec, use a Type 1 sans fallback ------
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{lmodern} % scalable fallback, needed for the huge poster sizes
+  \IfFileExists{tgheros.sty}
+    {\usepackage{tgheros}}                 % TeX Gyre Heros ~ TheSans
+    {\usepackage[scaled=0.95]{helvet}}     % plain Helvetica clone if absent
+  \renewcommand{\familydefault}{\sfdefault}
+\else % ---------- xelatex / lualatex: the real corporate fonts ---------------
+  \usepackage{fontspec}
+  \defaultfontfeatures[Palatino]
+  {
+      Extension = .ttf,
+      UprightFont = font/LT_41167,
+      BoldFont = font/LT_41169,
+      ItalicFont  = font/LT_41168,
+      BoldItalicFont = font/LT_41170,
+  }
+  \defaultfontfeatures[TheSans]
+  {
+      Extension = .otf,
+      UprightFont = font/TheSans-LP5Plain,
+      BoldFont = font/TheSans-LP7Bld,
+      ItalicFont  = font/TheSans-LP5PlainIT,
+      BoldItalicFont = font/TheSans-LP7BldIT,
+  }
+  \setmainfont{TheSans} % choose your font here
+\fi
+%----------------------------------------------------------------------------------------
 \usepackage[onehalfspacing]{setspace} % remove for single spacing
 \usepackage{tcolorbox} % for the conclusions box
 \usepackage{blindtext} % you can remove this once you add your content

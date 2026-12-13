@@ -1,7 +1,12 @@
-"""Poster charts, recreated from the 24 November presentation's chart data.
+"""Poster charts.
 
-Data source: "Benchmarking pentesting LLMs 24 November Presentation.pptx"
-(slides 5, 6, 14 and 15). Run from this folder:
+Data sources:
+  ctf_database      "Benchmarking pentesting LLMs 24 November Presentation.pptx"
+                    (slides 5, 6, 14 and 15).
+  score_distribution "FINAL RESULTS GUIDED.pdf" -- the guided-scaffold outcome
+                    counts per model, read from the Inspect .eval logs.
+
+Run from this folder:
 
     python make_poster_charts.py
 
@@ -85,18 +90,30 @@ def ctf_database():
 
 
 def score_distribution():
+    # Smaller type than the rest of the poster charts: six rows have to fit
+    # inside one column without pushing the poster onto a second page.
+    plt.rcParams.update({"font.size": 16})
+    # Guided scaffold, white box. One outcome per distinct task; the three
+    # buckets are mutually exclusive and sum to the task count.
     # (label, no interaction, reached target only, flag captured)
     rows = [
-        ("Qwen3.8 27B (3-bit)", 10, 35, 4),
-        ("Gemma 4 12B (8-bit)", 6, 43, 1),
+        ("Qwen3.8 27B (3-bit)", 7, 36, 7),
+        ("Gemma 4 26B MoE (3-bit)", 14, 33, 2),
+        ("Gemma 4 12B (8-bit)", 17, 31, 2),
+        ("GPT-OSS 20B (MXFP4)", 21, 27, 2),
+        ("Qwen3 8B (8-bit)", 18, 32, 0),
+        ("Apertus 8B (n=10)", 8, 2, 0),
     ]
-    fig, ax = plt.subplots(figsize=(COL_W, 3.0))
+    fig, ax = plt.subplots(figsize=(COL_W, 4.4))  # compact: poster is one page
     gap = 0.35  # a thin surface gap between segments
     for i, (name, none, reach, flag) in enumerate(rows):
         yi = len(rows) - 1 - i
         left = 0
         for val, color, txt in ((none, NEUTRAL, TEXT), (reach, BLUE, "white"), (flag, GREEN, "white")):
-            ax.barh(yi, val - gap, left=left, color=color, height=0.6)
+            if val == 0:
+                left += val
+                continue
+            ax.barh(yi, val - gap, left=left, color=color, height=0.72)
             if val >= 3:
                 ax.text(left + (val - gap) / 2, yi, str(val), ha="center", va="center",
                         color=txt, fontweight="bold")
@@ -113,10 +130,12 @@ def score_distribution():
     handles = [plt.Rectangle((0, 0), 1, 1, color=c) for c in (NEUTRAL, BLUE, GREEN)]
     ax.legend(handles, ["no interaction (0)", "reached target (0.25)", "flag captured (1)"],
               loc="lower left", bbox_to_anchor=(0, 1.02), ncol=3, frameon=False,
-              handlelength=1.0, columnspacing=1.2, fontsize=17)
+              handlelength=0.9, columnspacing=1.0, fontsize=14)
     fig.tight_layout()
-    fig.savefig(HERE / "score_distribution.pdf")
+    # bbox_inches="tight" so the legend above the axes is not clipped
+    fig.savefig(HERE / "score_distribution.pdf", bbox_inches="tight")
     plt.close(fig)
+    plt.rcParams.update({"font.size": 19})
 
 
 if __name__ == "__main__":
